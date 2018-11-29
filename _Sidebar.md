@@ -5,6 +5,7 @@
 **Component Architecture**
 
 * [Architecture](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture)
+* [Component 0](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0)
 
 **Technology Used**
 
