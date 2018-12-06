@@ -61,16 +61,51 @@ public static void main(String[] args){
 
 * **BpmnFileOpener**
 
-Description
+The BpmnFileOpener class is used to allow the user to choose a BPMN model to read. Once the user selects a BPMN model, its relative path is used by the extractor to locate the model from which it will start to extract data.
+The following piece of code shows how the BpmnFileOpener class works:
+
+```Java
+public String openFile() {
+	JFileChooser chooser = new JFileChooser(System.getProperty("user.dir"));
+	FileNameExtensionFilter filter = new FileNameExtensionFilter("File BPMN", "bpmn");
+	chooser.setFileFilter(filter);
+	int returnVal = chooser.showOpenDialog(null);
+	if (returnVal == JFileChooser.APPROVE_OPTION) {
+		System.out.println("You chose to open file: " + chooser.getSelectedFile().getName());
+	} else {
+		System.exit(0);
+	}
+	return chooser.getSelectedFile().getAbsolutePath();
+}	
+```
 
 * **BpmnBasicMetricsExtractor**
 
-Description
-
+The BpmnBasicMetricsExtractor class computes all the basic metrics out of the data extracted from the model.
+There are more than 200 differents functions that operate to extract metrics, once they come up with a result, it is added to the json file.
+The following piece of code shows how the metrics are extracted by their respective method and added into the Json file under the "Basic Metrics" section.
+```Java
+public void runMetrics() {
+	this.json.addBasicMetric("NT", this.getTasks());
+	this.json.addBasicMetric("NCD", this.getComplexDecisions());
+	this.json.addBasicMetric("NDOin", this.getDataObjectsInput());
+        ...
+}
+```
 * **BpmnAdvancedMetricsExtractor**
 
-Description
-
+The BpmnAdvancedMetricsExtractor class works basically like the BpmnBasicMetricsExtractor, there are only two differences:
+in order to extract some advanced metrics, this class needs to have some specific basic metrics values, so, a basicMetricExtractor is used by the class to provide those metrics.
+The second difference is that the BpmnAdvancedMetricsExtractor class uses external classes to compute metrics that are more complicated than others, those complex metrics may also need dedicated functions or algorithms to be computed.
+The extracted advanced metrics are added into the Json file under the "Advanced Metrics" section in the same way of the basic metrics:
+```Java
+public void runMetrics() {
+	json.addAdvancedMetric("CLA", getConnectivityLevelBetweenActivities());
+	json.addAdvancedMetric("CLP", getConnectivityLevelBetweenPartecipants());
+	json.addAdvancedMetric("PDOPin", getProportionOfIncomingDataObjectsAndTotalDataObjects());
+        ...
+}
+```
 * **JsonEncoder**
 
 Description
