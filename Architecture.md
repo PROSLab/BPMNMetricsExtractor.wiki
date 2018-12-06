@@ -8,7 +8,7 @@ Coming Soon: description of how these two components work together.
 
 ***
 
-# Metric Extractor Architecture
+# Metrics Extractor Architecture
 
 The _Metric Extractor_ is the main component of the whole project, it's purpose is to read a _BPMN_ file and extract different kinds of _data_ from it.
 The _data_ is used by the program to compute all the _Basic_ and _Advanced Metrics_, the _Metrics_ will then be stored into a _Json_ file.
