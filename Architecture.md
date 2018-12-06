@@ -61,8 +61,8 @@ public static void main(String[] args){
 
 * **BpmnFileOpener**
 
-The BpmnFileOpener class is used to allow the user to choose a BPMN model to read. Once the user selects a BPMN model, its relative path is used by the extractor to locate the model from which it will start to extract data.
-The following piece of code shows how the BpmnFileOpener class works:
+The BpmnFileOpener class is used to allow the user to choose a _BPMN model_ to read. Once the user selects a _BPMN model_, its relative path is used by the extractor to locate the model from which it will start to extract data.
+The following piece of code shows how the _BpmnFileOpener_ class works:
 
 ```Java
 public String openFile() {
@@ -81,9 +81,9 @@ public String openFile() {
 
 * **BpmnBasicMetricsExtractor**
 
-The BpmnBasicMetricsExtractor class computes all the basic metrics out of the data extracted from the model.
-There are more than 200 differents functions that operate to extract metrics, once they come up with a result, it is added to the json file.
-The following piece of code shows how the metrics are extracted by their respective method and added into the Json file under the "Basic Metrics" section.
+The _BpmnBasicMetricsExtractor_ class computes all the _basic metrics_ out of the data extracted from the _BPMN model_.
+There are more than 200 differents functions that operate to extract metrics, once they come up with a result, it is added to the _Json file_.
+The following piece of code shows how the metrics are extracted by their respective method and added into the _Json file_ under the "_Basic Metrics_" section.
 ```Java
 public void runMetrics() {
 	this.json.addBasicMetric("NT", this.getTasks());
@@ -94,13 +94,13 @@ public void runMetrics() {
 ```
 * **BpmnAdvancedMetricsExtractor**
 
-The BpmnAdvancedMetricsExtractor class works basically like the BpmnBasicMetricsExtractor, there are only two differences:
+The _BpmnAdvancedMetricsExtractor_ class works basically like the _BpmnBasicMetricsExtractor_, there are only two differences:
 
-in order to extract some advanced metrics, this class needs to have some specific basic metrics values, so, a basicMetricExtractor is used by the class to provide those metrics.
+in order to extract some _advanced metrics_, this class needs to have some specific _basic metrics_ values, so, a _basicMetricExtractor_ is used by the class to provide those metrics.
 
-The second difference is that the BpmnAdvancedMetricsExtractor class uses external classes to compute metrics that are more complicated than others, those complex metrics may also need dedicated functions or algorithms to be computed.
+The second difference is that the _BpmnAdvancedMetricsExtractor_ class uses _external classes_ to compute some metrics that are more complicated than others, those _complex metrics_ may also need dedicated functions or algorithms to be implemented.
 
-The extracted advanced metrics are added into the Json file under the "Advanced Metrics" section in the same way of the basic metrics:
+The extracted _advanced metrics_ are added into the _Json file_ under the "_Advanced Metrics_" section in the same way of the basic metrics:
 ```Java
 public void runMetrics() {
 	json.addAdvancedMetric("CLA", getConnectivityLevelBetweenActivities());
@@ -122,9 +122,9 @@ The Json file is structured like so:
 "Advanced Metrics":{}
 }
 ```
-The header contains the unique ID of the Json, its creation date and the BPMN model name. The ID will be really important when we will be saving this Json into the database, infact, it will serve as a bind for all the metrics extracted from the same model.
+The _Header_ contains the unique **ID** of the _Json_, its creation date and the _BPMN model name_. The _ID_ will be really important when we will save this _Json file_ into the _database_, infact, it will serve as a bind for all the metrics extracted from the same _BPMN model_.
 
-The Basic Metrics part contains all the extracted basic metrics and the Advanced Metrics contains all the extracted Advanced Metrics.
+The _Basic Metrics part_ contains all the extracted _basic metrics_ and the _Advanced Metrics part_ contains all the extracted _advanced metrics_.
 
 All we did to initialize the Json file is:
 ```Java
@@ -135,8 +135,8 @@ public void initializeJSON(){
 	this.json.put("Header", header).put("Basic Metrics", basicMetrics).put("Advanced Metrics", advancedMetrics);	
 }
 ```
-The JsonEncoder class also offers several method that will be used when we will export data from the Json file into the database.
-The method used to get Header's data is the following:
+The _JsonEncoder_ class also offers several method that will be used when we will export data from the _Json file_ into the _database_.
+The method used to get _Header_'s data is the following:
 
 ```Java
 public ArrayList<String> getHeaderValues() {
@@ -150,13 +150,13 @@ return values;
 }
 ```
 
-To get the basic and advanced metrics the method used is the same of the Header.
+To get the _basic_ and _advanced metrics_ the method used is the same of the _Header_.
 
 * **MySqlInterface**
 
-The MySqlInterface class provides a way to connect the program to a MySql Database to permanently save all the extracted metrics to keep them organized and structured.
+The _MySqlInterface_ class provides a way to connect the program to a _MySql Database_ to permanently save all the _extracted metrics_ to keep them organized and structured.
 
-The following method creates a connection to the database:
+The following method creates a connection to the _database_:
 
 ```Java
 public void connect() {
@@ -173,7 +173,7 @@ public void connect() {
 }
 ```
 
-To save basic metrics into the database we use this method:
+To save _basic metrics_ into the _database_ we use this method:
 
 ```Java
 private String insertBasicMetricsString(JsonEncoder json) {
@@ -189,7 +189,7 @@ private String insertBasicMetricsString(JsonEncoder json) {
 }
 ```
 
-The Database structure is described in the next paragraph by using an ER Diagram.
+The _database_ structure is described in the next paragraph by using an _ER Diagram_.
 
 ## ER Diagram
 The following picture describes the ER Diagram of the MySql Database.
