@@ -6,9 +6,12 @@ For the project's scope, a metric is defined as _**basic**_ _if it simply counts
 This information is useful to have a **preliminary view** on the model's composition in terms of the elements used to model a particular business process.
 
 Since there are almost _200_ basic metrics, instead of giving a detailed description of each one, we'll take a look at the private methods used to count the number of elements in a model.  
-The metrics will then be divided in macro-categories as defined by the _BPMN Standard_: 
+The metrics will then be divided in macro-categories as defined by the _BPMN Standard_
 * **Activities**
 * **Conversations**
 * **Events**
 * **Gateways**
+* **Swimlanes**
 * **Others**
+
+and presented by their name, which is pretty self-explainatory most of the times.
