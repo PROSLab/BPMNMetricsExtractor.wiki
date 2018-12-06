@@ -1,7 +1,7 @@
 # Brief Introduction
 
 The project architecture is defined by two main parts:
-* **Metric Extractor**
+* **Metrics Extractor**
 * **WebService**
 
 Coming Soon: description of how these two components work together.
