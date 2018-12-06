@@ -111,10 +111,10 @@ public void runMetrics() {
 ```
 * **JsonEncoder**
 
-The JsonEncoder class is used by the extractor to initialize a Json file which will be lately filled with all the metrics extracted from the file.
-It also provides methods to add basic and advanced metrics into it and also a method to create unique id based on the model file name and the time of creation.
+The _JsonEncoder_ class is used by the extractor to initialize a _Json file_ which will be lately filled with all the _metrics_ extracted from the _BPMN file_.
+It also provides methods to add _basic_ and _advanced metrics_ into it and also a method to create unique _ID_ based on the _BPMN model_ file name and the time of creation.
 
-The Json file is structured like so:
+The _Json file_ is structured like so:
 ```Java
 {
 "Header":{},
