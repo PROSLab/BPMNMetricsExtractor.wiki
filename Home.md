@@ -1,6 +1,6 @@
 ## Welcome to the BPMN_Metadata_Extractor wiki!
 
-This project consist of a _Metadata Extractor_ built for _BPMN_ models.
+This project consists of a _Metadata Extractor_ built for _BPMN_ models.
 It takes a _BPMN_ model as input and computes different kinds of metrics saving them into a _Json_ file which will be lately stored into a database.
 
 The project is built upon several components:
