@@ -135,6 +135,22 @@ public void initializeJSON(){
 	this.json.put("Header", header).put("Basic Metrics", basicMetrics).put("Advanced Metrics", advancedMetrics);	
 }
 ```
+The JsonEncoder class also offers several method that will be used when we will export data from the Json file into the database.
+The method used to get Header's data is the following:
+
+```Java
+public ArrayList<String> getHeaderValues() {
+	JSONObject header = this.json.getJSONObject("Header");
+	JSONArray namesArray = header.names();
+	ArrayList<String> values = new ArrayList<String>();
+	for (int i = 0; i < namesArray.length(); ++i) {
+	values.add(header.getString(namesArray.getString(i)));
+       }
+return values;
+}
+```
+
+To get the basic and advanced metrics the method used is the same of the Header.
 
 * **MySqlInterface**
 
