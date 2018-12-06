@@ -154,7 +154,42 @@ To get the basic and advanced metrics the method used is the same of the Header.
 
 * **MySqlInterface**
 
-Description
+The MySqlInterface class provides a way to connect the program to a MySql Database to permanently save all the extracted metrics to keep them organized and structured.
+
+The following method creates a connection to the database:
+
+```Java
+public void connect() {
+   try {
+	Class.forName(DRIVER_CLASS);
+	System.out.println("Connecting to database...");
+	connection = DriverManager.getConnection(CONN_STRING,USERNAME,PASSWORD);
+	System.out.println("Connected");
+	statement = connection.createStatement();   
+    } catch (SQLException | ClassNotFoundException e){
+         System.err.println(e);
+         closeConnection();
+    } 
+}
+```
+
+To save basic metrics into the database we use this method:
+
+```Java
+private String insertBasicMetricsString(JsonEncoder json) {
+	String insertInto = "INSERT INTO BASIC_METRICS VALUES ("; //Query start
+	ArrayList<Integer> basicMetricsValues = json.getBasicMetricsValues(); //Method called from the JsonEncoder class
+	insertInto += "'" + json.getModelId() + "', ";
+	for (int value : basicMetricsValues) {
+		insertInto += "'" + Integer.toString(value) + "', ";
+	}
+	String toReturn = insertInto.substring(0, insertInto.length()-2);
+	toReturn += ")";
+	return toReturn;
+}
+```
+
+The Database structure is described in the next paragraph by using an ER Diagram.
 
 ## ER Diagram
 The following picture describes the ER Diagram of the MySql Database.
