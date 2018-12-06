@@ -3,7 +3,7 @@
 This project consist of a _Metadata Extractor_ built for _BPMN_ models.
 It takes a _BPMN_ model as input and computes different kinds of metrics saving them into a _Json_ file which will be lately stored into a database.
 
-The project is build upon several components:
+The project is built upon several components:
 * Component 0: **Basic Metrics Extractor**
 * Component 1: **Advanced Metrics Extractor**
 * Component 2: **Json Encoder and Database Connection**
