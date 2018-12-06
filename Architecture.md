@@ -95,8 +95,11 @@ public void runMetrics() {
 * **BpmnAdvancedMetricsExtractor**
 
 The BpmnAdvancedMetricsExtractor class works basically like the BpmnBasicMetricsExtractor, there are only two differences:
+
 in order to extract some advanced metrics, this class needs to have some specific basic metrics values, so, a basicMetricExtractor is used by the class to provide those metrics.
+
 The second difference is that the BpmnAdvancedMetricsExtractor class uses external classes to compute metrics that are more complicated than others, those complex metrics may also need dedicated functions or algorithms to be computed.
+
 The extracted advanced metrics are added into the Json file under the "Advanced Metrics" section in the same way of the basic metrics:
 ```Java
 public void runMetrics() {
@@ -108,7 +111,30 @@ public void runMetrics() {
 ```
 * **JsonEncoder**
 
-Description
+The JsonEncoder class is used by the extractor to initialize a Json file which will be lately filled with all the metrics extracted from the file.
+It also provides methods to add basic and advanced metrics into it and also a method to create unique id based on the model file name and the time of creation.
+
+The Json file is structured like so:
+```Java
+{
+"Header":{},
+"Basic Metrics":{},
+"Advanced Metrics":{}
+}
+```
+The header contains the unique ID of the Json, its creation date and the BPMN model name. The ID will be really important when we will be saving this Json into the database, infact, it will serve as a bind for all the metrics extracted from the same model.
+
+The Basic Metrics part contains all the extracted basic metrics and the Advanced Metrics contains all the extracted Advanced Metrics.
+
+All we did to initialize the Json file is:
+```Java
+public void initializeJSON(){
+	JSONObject header = new JSONObject();	
+	JSONObject basicMetrics = new JSONObject();	
+	JSONObject advancedMetrics = new JSONObject();	
+	this.json.put("Header", header).put("Basic Metrics", basicMetrics).put("Advanced Metrics", advancedMetrics);	
+}
+```
 
 * **MySqlInterface**
 
