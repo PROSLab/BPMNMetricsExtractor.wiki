@@ -55,9 +55,9 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 An **Event** is _something that happens during the course of a Process. These events affect the flow of the model and usually have a cause or an impact_.
 
 Based on when they affect the flow, the events can be categorized in:
-* **Start Events** - that indicate where a Process will start
-* **Intermediate Events** - that may happen between a Start and an End Event, _affecting the flow of the Process_.
-* **End Events** - that indicate where a Process will end.
+* [**Start Events**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#start-events-related-metrics) - that indicate where a Process will start
+* [**Intermediate Events**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#intermediate-events-related-metrics) - that may happen between a Start and an End Event, _affecting the flow of the Process_.
+* [**End Events**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#end-events-related-metrics) - that indicate where a Process will end.
 
 Furthermore, _Events_ can have a **type** (e.g. _Message Start Event_ indicates a Start Event triggered by the catching of a message). Formally, the type of an Event is known as its **Event Definition**.
 An Event that has more than one definition is defined as a **Multiple Event**.
