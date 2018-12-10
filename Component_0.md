@@ -23,8 +23,8 @@ _For further information about the BPMN elements, please refer to the [BPMN 2.0 
 ## Flow Objects related metrics
 
 _Flow Objects_ define the behavior of a **Business Process**. There exists three types of Flow Objects:
-1. **Activities**
-2. **Events**
+1. [**Activities**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0/_edit#activities-related-metrics)
+2. [**Events**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0/_edit#events-related-metrics)
 3. **Gateways**
 
 In the following, flow objects related metrics will be presented.
@@ -60,6 +60,7 @@ Based on when they affect the flow, the events can be categorized in:
 * **End Events** - that indicate where a Process will end.
 
 Furthermore, _Events_ can have a **type** (e.g. _Message Start Event_ indicates a Start Event triggered by the catching of a message). Formally, the type of an Event is known as its **Event Definition**.
+An Event that has more than one definition is defined as a **Multiple Event**.
 
 ### Event Definitions related metrics
 
@@ -78,6 +79,95 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 * **NTEV**: _number of Timer Events_
 
 ### Start Events related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NSTEV**: _number of Start Events_
+* **NSTMEV**: _number of Start Message Events_
+* **NSTCOEV**: _number of Start Conditional Events_
+* **NSTSIGEV**: _number of Start Signal Events_
+* **NSTTEV**: _number of Start Timer Events_
+* **NSTMUEV**: _number of Start Multiple Events_
+* **NSTPMUEV**: _number of Start Parallel Multiple Events_
+
+### Intermediate Events related metrics
+
+Intermediate Events happens between a Start and an End Event, affecting the flow of the Process.
+They can have both a cause - or _trigger_ - (_**Intermediate Catch Events**_) or an impact - or _result_ - (_**Intermediate Throw Events**_). 
+
+Furthermore, Intermediate Events can be _attached to the boundary of an Activity_, in which case they are known as _**Boundary Events**_. Boundary Events are triggered by an _Exception in the normal flow of the Process_ and can be **Interrupting** or **Non-Interrupting**, based on whether they interrupt the Activity that triggered them or not.
+
+#### Intermediate Catch Events related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NICEV**: _number of Intermediate Catch Events_
+* **NICOMCEV**: _number of Intermediate Compensation Catch Events_
+* **NICONCEV**: _number of Intermediate Conditional Catch Events_
+* **NILCEV**: _number of Intermediate Link Catch Events_
+* **NIMCEV**: _number of Intermediate Message Catch Events_
+* **NISIGCEV**: _number of Intermediate Signal Catch Events_
+* **NIMUCEV**: _number of Intermediate Multiple Catch Events_
+* **NIPMUCEV**: _number of Intermediate Parallel Multiple Catch Events_
+
+#### Intermediate Throw Events related metrics 
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+
+* **NITEV**: _number of Intermediate Throw Events_
+* **NICOMTEV**: _number of Intermediate Compensation Throw Events_
+* **NIESCTEV**: _number of Intermediate Escalation Throw Events_
+* **NILTEV**: _number of Intermediate Link Throw Events_
+* **NIMTEV**: _number of Intermediate Message Throw Events_
+* **NISIGTEV**: _number of Intermediate Signal Throw Events_
+* **NIMUTEV**: _number of Intermediate Multiple Throw Events_
+
+#### Boundary Events related metrics
+* **NBEV**: _number of Boundary Events_
+
+For greater clarity, the other metrics related to Boundary Events will be presented in relation to their _interrupting_ characteristic.
+
+#### 1. Interrupting Boundary Events related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NIBEV**: _number of Interrupting Boundary Events_
+* **NIBCANCEV**: _number of Interrupting Boundary Cancel Events_
+* **NIBCOMPEV**: _number of Interrupting Boundary Compensation Events_
+* **NIBCOEV**: _number of Interrupting Boundary Conditional Events_
+* **NIBERREV**: _number of Interrupting Boundary Error Events_
+* **NIBESCEV**: _number of Interrupting Boundary Escalation Events_
+* **NIBMEV**: _number of Interrupting Boundary Message Events_
+* **NIBSIGEV**: _number of Interrupting Boundary Signal Events_
+* **NIBTEV**: _number of Interrupting Boundary Timer Events_
+
+#### 2. Non-Interrupting Boundary Events related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NBNIEV**: _number of Non-Interrupting Boundary Events_
+* **NBNIMEV**: _number of Non-Interrupting Boundary Message Events_
+* **NBNITEV**: _number of Non-Interrupting Boundary Timer Events_
+* **NBNICONEV**: _number of Non-Interrupting Boundary Conditional Events_
+* **NBNISIGEV**: _number of Non-Interrupting Boundary Signal Events_
+* **NBNIESCEV**: _number of Non-Interrupting Boundary Escalation Events_
+* **NBNIMUEV**: _number of Non-Interrupting Boundary Multiple Events_
+* **NBNIPMUEV**: _number of Non-Interrupting Boundary Parallel Multiple Events_
+
+### End Events related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NENDEV**: _number of End Events_
+* **NENDCEV**: _number of End Cancel Events_
+* **NENDCOMEV**: _number of End Compensation Events_
+* **NENDERREV**: _number of End Error Events_
+* **NENDESCEV**: _number of End Escalation Events_
+* **NENDMEV**: _number of End Message Events_
+* **NENDSIGEV**: _number of End Signal Events_
+* **NENDTEREV**: _number of End Terminate Events_
+* **NENDMUEV**: _number of End Multiple Events_
+
+
+
+
+
+
 
 
 
