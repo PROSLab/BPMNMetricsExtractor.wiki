@@ -50,6 +50,8 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 * **NSUB**: _number of Sub-Processes_
 * **NTR**: _number of Transactions_
 
+***
+
 ### Events related metrics
 
 An **Event** is _something that happens during the course of a Process. These events affect the flow of the model and usually have a cause or an impact_.
@@ -61,6 +63,12 @@ Based on when they affect the flow, the events can be categorized in:
 
 Furthermore, _Events_ can have a **type** (e.g. _Message Start Event_ indicates a Start Event triggered by the catching of a message). Formally, the type of an Event is known as its **Event Definition**.
 An Event that has more than one definition is defined as a **Multiple Event**.
+
+**NEV**: _number of Events_
+ 
+is the most generic Events related metric, it counts the number of events in the model.
+
+In the following, more specific metrics will be presented, according to the categorization showed before.
 
 ### Event Definitions related metrics
 
@@ -162,6 +170,74 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 * **NENDSIGEV**: _number of End Signal Events_
 * **NENDTEREV**: _number of End Terminate Events_
 * **NENDMUEV**: _number of End Multiple Events_
+
+***
+
+### Gateways related metrics
+
+Gateways _are used to control the divergence and convergence of the sequence flows (Edges connecting the BPMN elements)_.
+In general, if a Gateway has more than one outgoing Sequence Flow, it is said to be a **split gateway**.
+If a gateway has more than one incoming Sequence Flow instead, it is said to be a **join gateway**.
+
+This characteristic has been taken into account when implementing the _gateways related basic metrics_, in order to gather more information about the analyzed model.
+
+There exists five type of gateways:
+* **Exclusive Gateways**
+* **Inclusive Gateways**
+* **Parallel Gateways**
+* **Event-based Gateways**
+* **Complex Gateways**
+
+The generic basic metrics related to gateways are:
+* **NGA**: _number of Gateways_
+* **NFDG**: _number of Flow-Dividing Gateways_
+* **NFJG**: _number of Flow-Joining Gateways_
+* **NFJDG**: _number of Flow-Joining and Dividing Gateways_
+* **NSFG**: _number of outgoing sequence flows from Gateways_
+
+In the following, the metrics will be presented based on the Gateway's type they refer to.
+
+#### Exclusive Gateways related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NEDDB**: _number of Exclusive Data-Based Decisions_
+* **NFDEXG**: _number of Flow-Dividing Exclusive Gateways_
+* **NFJEXG**: _number of Flow-Joining Exclusive Gateways_
+* **NFJDEXG**: _number of Flow-Joining and Dividing Exclusive Gateways_
+
+#### Inclusive Gateways related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NID**: _number of Inclusive Decisions_
+* **NFDIG**: _number of Flow-Dividing Inclusive Gateways_
+* **NFJIG**: _number of Flow-Joining Inclusive Gateways_
+* **NFJDIG**: _number of Flow-Joining and Dividing Inclusive Gateways_
+
+#### Parallel Gateways related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NPG**: _number of Parallel Gateways_
+* **NFDPG**: _number of Flow-Dividing Parallel Gateways_
+* **NFJPG**: _number of Flow-Joining Parallel Gateways_
+* **NFJDPG**: _number of Flow-Joining and Dividing Parallel Gateways_
+
+#### Event-Based Gateways related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NEDEB**: _number of Event-Based Decisions_
+* **NFDEBG**: _number of Flow-Dividing Event-Based Gateways_
+* **NFJEBG**: _number of Flow-Joining Event-Based Gateways_
+* **NFJDEBG**: _number of Flow-Joining and Dividing Event-Based Gateways_
+
+#### Complex Gateways related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NCD**: _number of Complex Decisions_
+* **NFDCG**: _number of Flow-Dividing Complex Gateways_
+* **NFJCG**: _number of Flow-Joining Complex Gateways_
+* **NFJDCG**: _number of Flow-Joining and Dividing Complex Gateways_
+
+
 
 
 
