@@ -23,8 +23,8 @@ _For further information about the BPMN elements, please refer to the [BPMN 2.0 
 ## Flow Objects related metrics
 
 _Flow Objects_ define the behavior of a **Business Process**. There exists three types of Flow Objects:
-1. **Activities**
-2. **Events**
+1. [**Activities**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#activities-related-metrics)
+2. [**Events**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#events-related-metrics)
 3. **Gateways**
 
 In the following, flow objects related metrics will be presented.
