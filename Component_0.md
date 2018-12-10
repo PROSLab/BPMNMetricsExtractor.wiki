@@ -25,7 +25,7 @@ _For further information about the BPMN elements, please refer to the [BPMN 2.0 
 _Flow Objects_ define the behavior of a **Business Process**. There exists three types of Flow Objects:
 1. [**Activities**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#activities-related-metrics)
 2. [**Events**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#events-related-metrics)
-3. **Gateways**
+3. [**Gateways**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#gateways-related-metrics)
 
 In the following, flow objects related metrics will be presented.
 
@@ -182,11 +182,11 @@ If a gateway has more than one incoming Sequence Flow instead, it is said to be 
 This characteristic has been taken into account when implementing the _gateways related basic metrics_, in order to gather more information about the analyzed model.
 
 There exists five type of gateways:
-* **Exclusive Gateways**
-* **Inclusive Gateways**
-* **Parallel Gateways**
-* **Event-based Gateways**
-* **Complex Gateways**
+* [**Exclusive Gateways**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#exclusive-gateways-related-metrics)
+* [**Inclusive Gateways**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#inclusive-gateways-related-metrics)
+* [**Parallel Gateways**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#parallel-gateways-related-metrics)
+* [**Event-based Gateways**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#event-based-gateways-related-metrics)
+* [**Complex Gateways**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#complex-gateways-related-metrics)
 
 The generic basic metrics related to gateways are:
 * **NGA**: _number of Gateways_
@@ -236,6 +236,8 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 * **NFDCG**: _number of Flow-Dividing Complex Gateways_
 * **NFJCG**: _number of Flow-Joining Complex Gateways_
 * **NFJDCG**: _number of Flow-Joining and Dividing Complex Gateways_
+
+***
 
 
 
