@@ -13,9 +13,9 @@ The metrics will then be divided in macro-categories as defined by the _[BPMN 2.
 * [**Flow Objects**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#flow-objects-related-metrics)
 * [**Data**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#data-related-metrics)
 * [**Connecting Objects**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#connecting-objects-related-metrics)
-* **Swimlanes**
-* **Artifacts**
-* **Others**
+* [**Swimlanes**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#swimlanes-related-metrics)
+* [**Artifacts**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#artifacts-related-metrics)
+* [**Others**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#other-basic-metrics)
 
 _For further information about the BPMN elements, please refer to the [BPMN 2.0 Specification](https://www.omg.org/spec/BPMN/2.0/)_
 
