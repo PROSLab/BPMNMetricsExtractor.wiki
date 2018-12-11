@@ -10,9 +10,9 @@ Since there are almost _200_ basic metrics, instead of giving a detailed descrip
 Therefore, each metric will be of the form: **Acronym**: _expansion_.      
   
 The metrics will then be divided in macro-categories as defined by the _[BPMN 2.0 Specification](https://www.omg.org/spec/BPMN/2.0/)_.
-* **Flow Objects**
-* **Data**
-* **Connecting Objects**
+* [**Flow Objects**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#flow-objects-related-metrics)
+* [**Data**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#data-related-metrics)
+* [**Connecting Objects**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#connecting-objects-related-metrics)
 * **Swimlanes**
 * **Artifacts**
 * **Others**
@@ -259,7 +259,7 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 ## Connecting Objects related metrics
 
 Connecting Objects _are particular objects useful to connect Flow Objects to each other, establishing an order of execution - **in the case of Sequence Flows** - or to exchange other information_.
-There are four Connecting Objects:
+There are four _Connecting Objects_:
 * **Sequence Flows** - used to show the order that Activities will be performed in a Process
 * **Message Flows** - used to show the exchange of Messages between _Participants_ in a Process
 * **Associations** - used to link information and _Artifacts_ with BPMN graphical elements
@@ -272,6 +272,11 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 * **NDA**: _number of Data Associations_
 * **NDInA**: _number of Data Input Associations_
 * **NDOutA**: _number of Data Output Associations_
+
+***
+
+## Swimlanes related metrics
+
 
 
 
