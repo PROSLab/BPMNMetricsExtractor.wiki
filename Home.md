@@ -8,7 +8,7 @@ The project is built upon several components:
 * **Component 1:** Advanced Metrics Extractor
 * **Component 2:** Json Encoder and Database Connection
 
-More information about components can be found in their respective section of this Wiki.
+Further information about components can be found in their respective section of this Wiki.
 
 The project uses the following technologies:
 * **Programming Language:** Java
