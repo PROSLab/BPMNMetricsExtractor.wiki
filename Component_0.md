@@ -307,6 +307,115 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 
 ## Other basic metrics
 
+This category contains all the metrics that were too generic to fit in only one of the previous category (_e.g. number of Base Elements_) or that simply couldn't fit any (_e.g. number of Formal Expressions_).
+
+However, to keep things organized, the metrics will still be organized in _semantic groups_ where possible.
+
+#### Generic metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+
+* **NBEL**: _number of Base Elements_
+* **NCEL**: _number of Callable Elements_
+* **NCOL**: _number of Collaborations_
+* **NDEF**: _number of Definitions_
+* **NDOC**: _number of Documentations_
+* **NENDP**: _number of End Points_
+* **NFLEL**: _number of Flow Elements_
+* **NFLNO**: _number of Flow Nodes_
+* **NInS**: _number of Input Sets_
+* **NINTNO**: _number of Interaction Nodes_
+* **NIAEL**: _number of Item Aware Elements_
+* **NIDEF**: _number of Item Definitions_
+* **NLOOPCH**: _number of Loop Characteristics_
+* **NMILCH**: _number of Multi Instance Loop Characteristics_
+* **NOP**: _number of Operations_
+* **NOutS**: _number of Output Sets_
+* **NPROC**: _number of Processes_
+* **NPROP**: _number of Properties_
+* **NRE**: _number of Root Elements_
+
+#### Conversations related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NCONV**: _number of Conversations_
+* **NCCO**: _number of Call Conversations_
+* **NCONVAS**: _number of Conversation Associations_
+* **NCONVL**: _number of Conversation Links_
+* **NCONVN**: _number of Conversation Nodes_
+* **NSC**: _number of Subconversations_
+
+#### Resources related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NRES**: _number of Resources_
+* **NRESP**: _number of Resource Parameters_
+* **NRESPB**: _number of Resource Parameter Bindings_
+* **NRESR**: _number of Resource Roles_
+* **NRESAEX**: _number of Resource Assignment Expressions_
+
+#### Expressions related metrics
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NEXP**: _number of Expressions_
+* **NAC**: _number of Activation Conditions_
+* **NCOCON**: _number of Completion Conditions_
+* **NCOND**: _number of Conditions_
+* **NCONDEX**: _number of Condition Expressions_
+* **NFOREX**: _number of Formal Expressions_
+* **NLOOPCA**: _number of Loop Cardinalities_
+* **NTC**: _number of Time-Cycles_
+* **NTDA**: _number of Time Dates_
+* **NTDU**: _number of Time Durations_
+
+
+#### Correlations related metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NCORK**: _number of Correlation Keys_
+* **NCORP**: _number of Correlation Properties_
+* **NCORPB**: _number of Correlation Property Bindings_
+* **NCORPRE**: _number of Correlation Property Retrieval Expressions_
+* **NCORS**: _number of Correlations Subscriptions_
+
+
+#### Performers related metrics 
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NPER**: _number of Performers_
+* **NHP**: _number of Human Performers_
+* **NPO**: _number of Potential Owners_
+
+
+#### Other metrics
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NASI**: _number of Assignments_
+* **NAUD**: _number of Auditings_
+* **NCVAL**: _number of Category Values_
+* **NCBDEF**: _number of Complex Behavior Definitions_
+* **NERR**: _number of Errors_
+* **NESC**: _number of Escalations_
+* **NEXT**: _number of Extensions_
+* **NEXTEL**: _number of Extension Elements_
+* **NGC**: _number of Global Conversations_
+* **NIMP**: _number of Imports_
+* **NINTE**: _number of Interfaces_
+* **NIOB**: _number of IO Bindings_
+* **NIOS**: _number of IO Specifications_
+* **NMES**: _number of Messages_
+* **NMESFA**: _number of Message Flow Associations_
+* **NMON**: _number of Monitorings_
+* **NPAS**: _number of Participant Associations_
+* **NPM**: _number of Participant Multiplicities_
+* **NREL**: _number of Relationships_
+* **NREN**: _number of Renderings_
+* **NSC**: _number of Scripts_
+* **NSI**: _number of Signals_
+* **NTEX**: _number of Texts_
+
+
+
+
 
 
 
