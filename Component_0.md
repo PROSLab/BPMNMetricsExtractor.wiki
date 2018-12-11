@@ -277,6 +277,41 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 
 ## Swimlanes related metrics
 
+Swimlanes _are a a way of grouping the modelling elements of the BPMN_.
+There exists two kinds of _Swimlanes_:
+* **Pools** - used for partitioning a set of _Activities_ from other _Pools_ (_**B2B context**_)
+* **Lanes** - used to organize and categorize _Activities_. A Lane is a _sub-partition within a Process_
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NP**: _number of Pools_
+* **NL**: _number of Lanes_
+
+***
+
+## Artifacts related metrics
+
+Artifacts _are used to provide additional information about the Process_. The standardized _Artifacts_ are:
+* **Groups** - grouping of graphical elements that are within the same _Category_
+* **Text Annotations** - mechanism to provide additional _text information for the reader of the BPMN Diagram_
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NTEXA**: _number of Text Annotations_
+
+***
+
+## Other basic metrics
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
