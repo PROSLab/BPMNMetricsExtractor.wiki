@@ -241,6 +241,44 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 
 ## Data related metrics
 
+During the execution a Business Process, _data may be produced_. **Data Objects** _provide information about what Activities require to be performed and/or what they produce.
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+
+* **NDO**: _number of Data Objects_
+* **NDOR**: _number of Data Object References_
+* **NDSTA**: _number of Data States_
+* **NDSTO**: _number of Data Stores_
+* **NInDI**: _number of Input Data Items_
+* **NOutDI**: _number of Output Data Items_
+* **NDOin**: _number of Data Objects that are input of activities_
+* **NDOout**: _number of Data Objects that are output of activities_
+
+***
+
+## Connecting Objects related metrics
+
+Connecting Objects _are particular objects useful to connect Flow Objects to each other, establishing an order of execution - **in the case of Sequence Flows** - or to exchange other information_.
+There are four Connecting Objects:
+* **Sequence Flows** - used to show the order that Activities will be performed in a Process
+* **Message Flows** - used to show the exchange of Messages between _Participants_ in a Process
+* **Associations** - used to link information and _Artifacts_ with BPMN graphical elements
+* **Data Associations** - used to move data between _Data Objects_ and inputs and outputs of _Activities_
+
+The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NSEQF**: _number of Sequence Flows_
+* **NMF**: _number of Message Flows_
+* **NASO**: _number of Associations_
+* **NDA**: _number of Data Associations_
+* **NDInA**: _number of Data Input Associations_
+* **NDOutA**: _number of Data Output Associations_
+
+
+
+
+
+
+
 
 
 
