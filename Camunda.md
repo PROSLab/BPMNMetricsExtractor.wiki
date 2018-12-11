@@ -11,7 +11,7 @@ File file = new File("PATH/TO/MODEL.bpmn");
 BpmnModelInstance modelInstance = Bpmn.readModelFromFile(file);
 ```
 
-And to extract the number of occurrences of a specific element in the model all we did is:
+And all we did to extract the number of occurrences of a specific element in the model  is:
 
 ```Java
 int numberOfTasks = modelInstance.getModelElementsByType(taskType).size();
