@@ -1,5 +1,5 @@
 #  Basic Metrics Extractor
-## IN PROGRESS
+
 Component 0 ( _Basic Metrics Extractor_ from now on) is used in order to extract the basic information from the input-given _BPMN model_.
 For the project's scope, a metric is defined as _**basic**_ _if it simply counts the number of an element - of the specified type - that is present in the model_ ( _e.g. number of parallel gateways splitting the flow, number of tasks, etc._ ).
 
