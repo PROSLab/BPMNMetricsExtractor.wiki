@@ -1,0 +1,50 @@
+# Advanced Metrics Extractor 
+
+Component 1 ( _Advanced Metrics Extractor_ from now on) is used in order to extract (more or less) complex information from the input-given BPMN model.
+For the project's scope, a metric is defined as **advanced** if it is derived by computations and/or aggregation of basic metrics and on the model's elements.
+
+This type of metrics is useful to have an **in-depth analysis** of the model, exposing a wide variety of informations, ranging from graphs theories related metrics to proportions between model elements.
+
+For this, and beacuse all of those metrics are derived from the works of BPM experts from all over the world, we will be dividing them according to their author.
+* Rolón's Metrics
+* Cardoso's Metrics
+* Khlif's Metrics
+* Gruhn's and Laue's Metrics
+* Reijers' and Vanderfeesten's Metrics
+* Latva-Koivisto's Metrics
+* Mendling's Metrics
+* Lassen's and van der Aalst's Metrics
+* Kluza's and Nalepa's Metrics
+* Others
+
+## Rolón's Metrics
+
+Some of _Rolón's Metrics_ are the same as some of the metrics extracted by the Basic Metrics Extractor, but, for the sake of completeness, we decided to refer them anyway. There's not much to say about them, as they are already self explanatory.
+* **TNT**: _total number of Tasks_
+* **TNCS**: _total number of Collapsed Subprocess_
+* **TNA**: _total number of Activities_
+* **TNDO**: _total number of Data Objects_
+* **TNG**: _total number of Gateways_
+* **TNEE**: _total number of End Events_
+* **TNIE**: _total number of Intermediate Events_
+* **TNSE**: _total number of Start Events_
+* **TNE**: _total number of Events_
+* **TNSF**: _total number of Sequence Flows_
+
+Two of the the Rolón's metrics measure the **connectivity** level of precise elements of the model, in particular activities and partecipants (pools). This value is given by the division between the number of the elements and the number of every flows that connects them. 
+* **CLA**: _connectivity level between activities_ (TNA/NSFA)
+* **CLP**: _connectivity level between partecipants_ (NMF/NP)
+
+The last four of Rolón's metrics measure various kind of **proportions** between elements of the model.
+* **PDOPin**: _proportion of data objects as incoming products and total data objects_ (NDOIn/TNDO)
+* **PDOPout**: _proportion of data objects as outgoing products and total data objects_ (NDOOut/TNDO)
+* **PDOTOut**: _proportion of data objects as outgoing product of activities of the model_ (NDOOut/TNT)
+* **PLT**: _proportion of pools/lanes and activities_ (NL/TNT)
+
+
+
+## Cardoso's Metrics 
+
+* **NOA**: _number of Activities_
+* **NOAC**: _number of Activities and Control-Flow_
+* **NOAJS**: _number of Activities, Joins and Splits_
