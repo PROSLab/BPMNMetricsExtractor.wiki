@@ -1,0 +1,1 @@
+#Component 2: JsonEncoder and MySqlInterface
