@@ -27,6 +27,7 @@ _Flow Objects_ define the behavior of a **Business Process**. There exists three
 2. [**Events**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#events-related-metrics)
 3. [**Gateways**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_0#gateways-related-metrics)
 
+The majority of the metrics implemented by the **Basic Metrics Extractor** are related to this macro-category.
 In the following, flow objects related metrics will be presented.
 
 ### Activities related metrics
@@ -49,6 +50,7 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 * **NFJDT**: _number of Flow-Joining and Flow-Dividing Tasks_
 * **NSUB**: _number of Sub-Processes_
 * **NTR**: _number of Transactions_
+* **NSFA**: _number of Sequence Flows between Activities_
 
 ***
 
@@ -64,9 +66,12 @@ Based on when they affect the flow, the events can be categorized in:
 Furthermore, _Events_ can have a **type** (e.g. _Message Start Event_ indicates a Start Event triggered by the catching of a message). Formally, the type of an Event is known as its **Event Definition**.
 An Event that has more than one definition is defined as a **Multiple Event**.
 
-**NEV**: _number of Events_
+* **NEV**: _number of Events_
+* **NCATEV**: _number of Catch Events_
+* **NTHEV**: _number of Throw Events_
+* **NSFE**: _number of outgoing Sequence Flows from Events_
  
-is the most generic Events related metric, it counts the number of events in the model.
+are the most generic Events related metrics.
 
 In the following, more specific metrics will be presented, according to the categorization showed before.
 
@@ -295,6 +300,7 @@ Artifacts _are used to provide additional information about the Process_. The st
 * **Text Annotations** - mechanism to provide additional _text information for the reader of the BPMN Diagram_
 
 The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
+* **NART**: _number of Artifacts_
 * **NTEXA**: _number of Text Annotations_
 
 ***
