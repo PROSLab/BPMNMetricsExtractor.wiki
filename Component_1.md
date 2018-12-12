@@ -31,7 +31,7 @@ Some of _Rolón's Metrics_ are the same as some of the metrics extracted by the 
 * **TNE**: _total number of Events_
 * **TNSF**: _total number of Sequence Flows_
 
-Two of the the Rolón's metrics measure the **connectivity** level of precise elements of the model, in particular activities and partecipants (pools). This value is given by the division between the number of the elements and the number of every flows that connects them. 
+Two of the Rolón's metrics measure the **connectivity** level of precise elements in the model, in particular activities and partecipants (pools). This value is given by the division between the number of the elements and the number of every flows that connects them. 
 * **CLA**: _connectivity level between activities_ (TNA/NSFA)
 * **CLP**: _connectivity level between partecipants_ (NMF/NP)
 
@@ -44,7 +44,15 @@ The last four of Rolón's metrics measure various kind of **proportions** betwee
 
 
 ## Cardoso's Metrics 
-
+* **CFC**: _control-flow Complexity_
 * **NOA**: _number of Activities_
 * **NOAC**: _number of Activities and Control-Flow_
 * **NOAJS**: _number of Activities, Joins and Splits_
+* **HPC_D**: _Halstead-based Process Complexity (process difficulty)_
+* **HPC_N**: _Halstead-based Process Complexity (process lenght)_
+* **HPC_V**: _Halstead-based Process Complexity (process volume)_
+* **NoI/Fan-In**: _number of Activities inputs_
+* **NoO/Fan-Out**: _number of Activities outputs_
+* **Lenght**: _Activities lenght_ (number of activities)
+* **IC**: _Interface Complexity of Activities_
+* **NOF**: _number of Control Flow connections (number of archs)_
