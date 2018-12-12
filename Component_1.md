@@ -6,7 +6,7 @@ For the project's scope, a metric is defined as **advanced** if it is derived by
 This type of metrics is useful to have an **in-depth analysis** of the model, exposing a wide variety of informations, ranging from graphs theories related metrics to proportions between model elements.
 
 For this, and beacuse all of those metrics are derived from the works of BPM experts from all over the world, we will be dividing them according to their author.
-* [**Rolón's Metrics**] (https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1#rolón's-metrics)
+* [**Rolón's Metrics**] (https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1#rol%C3%B3ns-metrics)
 * Cardoso's Metrics
 * Khlif's Metrics
 * Gruhn's and Laue's Metrics
