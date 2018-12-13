@@ -1,0 +1,3 @@
+# JSON Encoder and MySqlInterface
+
+Component 2 ( JSONEncoder and MysqlInterface from now on) is used...
