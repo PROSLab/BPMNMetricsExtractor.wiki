@@ -14,4 +14,4 @@ The project uses the following technologies:
 * **Programming Language:** Java 8
 * **External Libraries:** Camunda 7.7, Jersey 2.2.7
 * **Server:** Tomcat 9.0
-* **DBMS:** MySql
+* **DBMS:** MySql 8.0.13
