@@ -5,4 +5,5 @@ The MysqlInterface permanently saves the JSON file into the database. The databa
 * Basic Metrics
 * Advanced Metrics
 * Header
+
 Each table corresponds to an entry of the JSON file, infact, the database architecture completely reflects the JSON structure.
