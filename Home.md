@@ -11,6 +11,7 @@ The project is built upon several components:
 Further information about components can be found in their respective sections of this Wiki.
 
 The project uses the following technologies:
-* **Programming Language:** Java
-* **External Libraries:** Camunda
+* **Programming Language:** Java 8
+* **External Libraries:** Camunda 7.7, Jersey 2.2.7
+* **Server:** Tomcat 9.0
 * **DBMS:** MySql
