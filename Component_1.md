@@ -19,6 +19,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 
 ## Rolón's Metrics
 
+(Rolón E, Ruiz F, García F, Piattini M (2006) Applying software metrics to evaluate business process models)
 Some of _Rolón's Metrics_ are the same as some of the metrics extracted by the Basic Metrics Extractor, but, for the sake of completeness, we decided to refer them anyway. There's not much to say about them, as they are already self explanatory.
 * **TNT**: _total number of Tasks_
 * **TNCS**: _total number of Collapsed Subprocess_
@@ -43,11 +44,18 @@ The last four of Rolón's metrics measure various kind of **proportions** betwee
 
 
 
-## Cardoso's Metrics 
+## Cardoso's Metrics
+Cardoso's first metric is the Control-Flow Complexity. It represents a weighted sum of all connectors that are used in a process model. In particular, every Exclusive (split) Gateway's value corresponds to the number of outgoing flows; every Inclusive (split) Gateway's value corresponds to 2^n - 1, where n is the number of outgoing flows; every Parallel (split) Gateway's value corresponds to 1. The other types of Gateway are not covered in the original source, so they haven't been considered. 
+The complexity value affects the readbility, the maintanability, the reliability and other proprieties of the model.
+(J. Cardoso (2007) Control-flow complexity measurement of processes and weyuker’s properties.)
 * **CFC**: _control-flow Complexity_
+
+Three other Cardoso's metrics are based on the number of Activities and Gateways in the model.
 * **NOA**: _number of Activities_
 * **NOAC**: _number of Activities and Control-Flow_
 * **NOAJS**: _number of Activities, Joins and Splits_
+
+Three Cardoso's metrics are based on the works of Halstead
 * **HPC_D**: _Halstead-based Process Complexity (process difficulty)_
 * **HPC_N**: _Halstead-based Process Complexity (process lenght)_
 * **HPC_V**: _Halstead-based Process Complexity (process volume)_
