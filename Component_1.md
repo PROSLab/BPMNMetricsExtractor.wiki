@@ -55,7 +55,14 @@ Three other Cardoso's metrics are based on the number of Activities and Gateways
 * **NOAC**: _number of Activities and Control-Flow_
 * **NOAJS**: _number of Activities, Joins and Splits_
 
-Three Cardoso's metrics are based on the works of Halstead
+Three Cardoso's metrics are based on the works of Halstead, whose measures are among the most important in the field of software complexity. 
+Those metrics are based on four values:
+* n1 = number of unique operators => number of unique activities and control-flow elements
+* n2 = number of unique operands => number of unique data variables
+* N1 = total number of operator occurrences => total number of activities and control-flow elements
+* N2 = total number of operand occurrences => total number of data variables
+
+
 * **HPC_D**: _Halstead-based Process Complexity (process difficulty)_
 * **HPC_N**: _Halstead-based Process Complexity (process lenght)_
 * **HPC_V**: _Halstead-based Process Complexity (process volume)_
