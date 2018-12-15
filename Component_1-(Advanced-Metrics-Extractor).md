@@ -99,9 +99,16 @@ This paper presents the number of Sequence Flows metrics, that is equal to the N
 *by Khlif W, Makni L, Zaaboub N, Ben-Abdallah H (2009, doi = {10.1007/978-3-540-69534-9\_36})*
 
 The Cross Connectivity metric is used to "measure the strength of the links between process model elements", so to measure the complexity of the mental operations that the reader of the model has to do in order to understand it. It is based on the "weakest-link metaphor", thus what counts the most it's the hardest part to understand in the model. A lower CC value means that they are more prone to include errore, because they are harder to understand.
-To get to this value, first we calculate the weight of every node in the model. Given the value *d* to represent the degree of the node (the number of incoming and outgoing flows of the node):
+To get to this value, first we calculate the *weight of every node* in the model. Given the value *d* to represent the degree of the node (the number of incoming and outgoing flows of the node):
 * if the node is an Exclusive Gateway, its weight is `1/d`; 
 * if it's an Inclusive Gateway, its weight is `(1 / 2^d - 1) + ((2^d - 2) / (2^d - 1)) * 1 / d; `
-* otherwise, it is 1.
+* otherwise, it is 1
+The paper does not explicitly take into consideration every form of BPM Element, so we decided to give the type of nodes that were not nominated a weight of 1.
+After we got the weight of every node, we proceed to calculate the *weight of the arcs*.
+The weight of an arc is given by the product of the weight of his source node and the weight of his target node.
+`W(a) = w(src(a)) · w(dest(a))`
+With the weight of every arc in the model, we can obtain the *value of every path*. A path is the sequence of arcs that should be followed to get from a node n1 to a node n2. Its value is the product of the weights of every arc in the path. 
+`v(p) = W(a1) ·W(a2) · ... ·W(ax)`
+
 
 * **CC**: _Cross-Connectivity_
