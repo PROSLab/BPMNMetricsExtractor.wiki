@@ -127,3 +127,17 @@ Eventually, with the values of the connections between every pair of nodes in th
 
 ## Metrics from " Quality metrics for business process modeling"
 *by Khlif W, Makni L, Zaaboub N, Ben-Abdallah H (2009)*
+
+The aim of the paper is to provide an adaptation of OO Software metrics for BPMN models. Besides some metric that we already covered, like the Halstead-based ones or the IC, the paper provides the definitions for the Imported Coupling of a Process and the Exported Coupling of a Process. Those metrics are used to provide a quality value that represents the coupling of a model.
+The ICP and the ECP are given by the sum of every outgoing/incoming flow of each task and/or of each task that is contained in the process (in case of subprocesses).
+* **ICP**: _Imported Coupling of a Process_
+* **ECP**: _Exported Coupling of a Process_
+
+## Metrics from "Complexity metrics for business process models"
+*by Gruhn V, Laue R (2006)*
+
+
+
+* **W**: _Cognitive Weight_
+* **MaxND**: _Maximum nesting depth_
+* **MeanND**: _Mean nesting depth_
