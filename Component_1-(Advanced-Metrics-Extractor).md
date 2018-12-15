@@ -17,7 +17,8 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * Kluza's and Nalepa's Metrics
 * Others
 
-## Rolón's Metrics
+## Metrics from "Applying software metrics to evaluate business process models"
+*by Rolón E, Ruiz F, García F, Piattini M (2006)*
 
 (Rolón E, Ruiz F, García F, Piattini M (2006) Applying software metrics to evaluate business process models)
 Some of _Rolón's Metrics_ are the same as some of the metrics extracted by the Basic Metrics Extractor, but, for the sake of completeness, we decided to refer them anyway. There's not much to say about them, as they are already self explanatory.
@@ -45,7 +46,7 @@ The last four of Rolón's metrics measure various kind of **proportions** betwee
 
 
 ## Metrics from "Control-flow complexity measurement of processes and weyuker’s properties"
-### by J. Cardoso (2007, doi = {10.1007/11837862\_13})
+*by J. Cardoso (2007, doi = {10.1007/11837862\_13})*
 Cardoso's first metric is the Control-Flow Complexity. It represents a weighted sum of all connectors that are used in a process model. In particular, every Exclusive (split) Gateway's value corresponds to the number of outgoing flows; every Inclusive (split) Gateway's value corresponds to 2^n - 1, where n is the number of outgoing flows; every Parallel (split) Gateway's value corresponds to 1. The other types of Gateway are not covered in the original source, so they haven't been considered. 
 The complexity value affects the readbility, the maintanability, the reliability and other proprieties of the model.
 * **CFC**: _control-flow Complexity_
