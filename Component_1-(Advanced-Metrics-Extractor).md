@@ -6,7 +6,7 @@ For the project's scope, a metric is defined as **advanced** if it is derived by
 This type of metrics is useful to have an **in-depth analysis** of the model, exposing a wide variety of informations, ranging from graphs theories related metrics to proportions between model elements.
 
 For this, and beacuse all of those metrics are derived from the works of BPM experts from all over the world, we will be dividing them according to their author.
-
+* [**Applying software metrics to evaluate business process models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-%28Advanced-Metrics-Extractor%29/_edit#metrics-from-applying-software-metrics-to-evaluate-business-process-models)
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
@@ -38,9 +38,13 @@ The last four of Rolón's metrics measure various kind of **proportions** betwee
 
 ## Metrics from "Control-flow complexity measurement of processes and weyuker’s properties"
 *by J. Cardoso (2007, doi = {10.1007/11837862\_13})*
+
 Cardoso's first metric is the Control-Flow Complexity. It represents a weighted sum of all connectors that are used in a process model. In particular, every Exclusive (split) Gateway's value corresponds to the number of outgoing flows; every Inclusive (split) Gateway's value corresponds to 2^n - 1, where n is the number of outgoing flows; every Parallel (split) Gateway's value corresponds to 1. The other types of Gateway are not covered in the original source, so they haven't been considered. 
 The complexity value affects the readbility, the maintanability, the reliability and other proprieties of the model.
 * **CFC**: _control-flow Complexity_
+
+## Metrics from "A Discourse on Complexity of Process Models"
+*J. Cardoso, J. Mendling, G. Neumann, H.A. Reijers (2006, doi = {10.1007/11837862\_13}), contained in Business Process Management Workshops by Johann Eder, Schahram Dustdar (Eds.)*
 
 Three other Cardoso's metrics are based on the number of Activities and Gateways in the model.
 * **NOA**: _number of Activities_
