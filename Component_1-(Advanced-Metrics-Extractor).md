@@ -97,7 +97,7 @@ This paper presents the number of Sequence Flows metrics, that is equal to the N
 * **TNSF**: _total number of Sequence Flows_
 
 ## Metrics from "On a quest for good process models: the cross-connectivity metric"
-* Vanderfeesten I, Reijers HA, Mendling J, van der Aalst WM, Cardoso J (2008, doi = {10.1007/978-3-540-69534-9\_36})*
+*Vanderfeesten I, Reijers HA, Mendling J, van der Aalst WM, Cardoso J (2008, doi = {10.1007/978-3-540-69534-9\_36})*
 
 The Cross Connectivity metric is used to "measure the strength of the links between process model elements", so to measure the complexity of the mental operations that the reader of the model has to do in order to understand it. It is based on the "weakest-link metaphor", thus what counts the most it's the hardest part to understand in the model. A lower CC value means that they are more prone to include errore, because they are harder to understand.
 To get to this value, first we calculate the *weight of every node* in the model. Given the value *d* to represent the degree of the node (the number of incoming and outgoing flows of the node):
