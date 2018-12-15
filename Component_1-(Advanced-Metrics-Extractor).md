@@ -78,8 +78,11 @@ The paper also discusses about a software complexity metric that is based on the
 
 ``IC = Length * (number of inputs * number of ouputs)^2``
 
-* **NoI/Fan-In**: _number of Activities inputs_
-* **NoO/Fan-Out**: _number of Activities outputs_
+During the calculation of a software's complexity, length represents the number lines of code (LOC), and the number of inputs/outputs are represent the the flows of local information entering/leaving.
+For BPM model instead, the length of an activity is 1 if it is a black box, while it is represented by its LOC if it's a white box (we always consider activities as white box, so length is actually the same as the number of activities in the model): the fan-in/out are the number of Data Input/Output Associations.
+The four metrics that we obtain are: 
+* **NoI**: _number of Activities inputs (Fan-In)_
+* **NoO**: _number of Activities outputs (Fan-Out)_
 * **Lenght**: _Activities lenght_ (number of activities)
 * **IC**: _Interface Complexity of Activities_
 
