@@ -55,10 +55,10 @@ Three other Cardoso's metrics are based on the number of Activities and Gateways
 
 Three Cardoso's metrics are based on the works of Halstead, whose measures are among the most important in the field of software complexity. 
 Those metrics are based on four values. We report their original meaning and the meaning in the BPMN field:
-* n1 = number of unique operators => number of unique activities and control-flow elements
-* n2 = number of unique operands => number of unique data variables
-* N1 = total number of operator occurrences => total number of activities and control-flow elements
-* N2 = total number of operand occurrences => total number of data variables
+* *n1* = number of unique operators => number of unique activities and control-flow elements
+* *n2* = number of unique operands => number of unique data variables
+* *N1* = total number of operator occurrences => total number of activities and control-flow elements
+* *N2* = total number of operand occurrences => total number of data variables
 
 
 * **HPC_D**: _Halstead-based Process Complexity (process difficulty)_
