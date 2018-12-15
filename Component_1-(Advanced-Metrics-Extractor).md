@@ -6,16 +6,7 @@ For the project's scope, a metric is defined as **advanced** if it is derived by
 This type of metrics is useful to have an **in-depth analysis** of the model, exposing a wide variety of informations, ranging from graphs theories related metrics to proportions between model elements.
 
 For this, and beacuse all of those metrics are derived from the works of BPM experts from all over the world, we will be dividing them according to their author.
-* [**Rolón's Metrics**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1#rol%C3%B3ns-metrics)
-* [**Cardoso's Metrics**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1#cardosos-metrics)
-* Khlif's Metrics
-* Gruhn's and Laue's Metrics
-* Reijers' and Vanderfeesten's Metrics
-* Latva-Koivisto's Metrics
-* Mendling's Metrics
-* Lassen's and van der Aalst's Metrics
-* Kluza's and Nalepa's Metrics
-* Others
+
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
