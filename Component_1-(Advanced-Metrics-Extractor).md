@@ -10,6 +10,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**Control-flow complexity measurement of processes and weyuker’s properties**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-control-flow-complexity-measurement-of-processes-and-weyukers-properties)
 * [**A Discourse on Complexity of Process Models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-a-discourse-on-complexity-of-process-models)
 * [**Prediction Models for BPMN Usability and Maintainability**]()
+* [**Quality metrics for business process modeling**]
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
@@ -89,9 +90,14 @@ The last metric discussed in the paper is the NOF, the number of archs present i
 * **NOF**: _number of Control Flow connections (number of archs)_
 
 ## Metrics from "Prediction Models for BPMN Usability and Maintainability"
-*by Rolón E, Sanchez L, Garcia F, Ruiz F, Piattini M, Caivano D, Visaggio G (2009, doi = {10.1007/11837862\_13}*
+*by Rolón E, Sanchez L, Garcia F, Ruiz F, Piattini M, Caivano D, Visaggio G (2009, doi = {10.1007/11837862\_13})*
 
 This paper presents the number of Sequence Flows metrics, that is equal to the NOF metric, and that is already extracted by the Basic Metrics Extractor.
 * **TNSF**: _total number of Sequence Flows_
 
-##
+## Metrics from " Quality metrics for business process modeling"
+*by Khlif W, Makni L, Zaaboub N, Ben-Abdallah H (2009, doi = {10.1007/978-3-540-69534-9\_36})*
+
+
+
+* **CC**: _Cross-Connectivity_
