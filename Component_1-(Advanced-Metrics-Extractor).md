@@ -71,9 +71,12 @@ Thus we get three metrics:
 * **HPC_N**: _Halstead-based Process Complexity (process lenght)_
 * **HPC_V**: _Halstead-based Process Complexity (process volume)_
 
-
+The paper also discusses about a software complexity metric that is based on the impact of the information flow in a program’s structure. This is adapted to evaluate the complexity of processes in BPM, obtaining the Interface Complexity (IC), that is defined as:
+``IC = Length * (number of inputs * number of ouputs)^2``
 * **NoI/Fan-In**: _number of Activities inputs_
 * **NoO/Fan-Out**: _number of Activities outputs_
 * **Lenght**: _Activities lenght_ (number of activities)
 * **IC**: _Interface Complexity of Activities_
+
+
 * **NOF**: _number of Control Flow connections (number of archs)_
