@@ -46,7 +46,7 @@ The complexity value affects the readbility, the maintanability, the reliability
 * **CFC**: _control-flow Complexity_
 
 ## Metrics from "A Discourse on Complexity of Process Models"
-*J. Cardoso, J. Mendling, G. Neumann, H.A. Reijers (2006, doi = {10.1007/11837862\_13}), contained in Business Process Management Workshops by Johann Eder, Schahram Dustdar (Eds.)*
+*by J. Cardoso, J. Mendling, G. Neumann, H.A. Reijers (2006, doi = {10.1007/11837862\_13}), contained in Business Process Management Workshops by Johann Eder, Schahram Dustdar (Eds.)*
 
 Three other Cardoso's metrics are based on the number of Activities and Gateways in the model.
 * **NOA**: _number of Activities_
@@ -59,11 +59,17 @@ Those metrics are based on four values. We report their original meaning and the
 * *n2* = number of unique operands => number of unique data variables
 * *N1* = total number of operator occurrences => total number of activities and control-flow elements
 * *N2* = total number of operand occurrences => total number of data variables
-
-
+From those numbers, we can get to the Halstead-based Process Complexity (HPC) measures for process' length, volume and 
+difficulty. They are calculated as follows:
+* Process Length: N = n1*log2(n1) + n2*log2(n2)
+* Process Volume: V = (N1+N2)*log2(n1+n2)
+* Process Difficulty: D = (n1/2)*(N2/n2)
+Thus we get three metrics:
 * **HPC_D**: _Halstead-based Process Complexity (process difficulty)_
 * **HPC_N**: _Halstead-based Process Complexity (process lenght)_
 * **HPC_V**: _Halstead-based Process Complexity (process volume)_
+
+
 * **NoI/Fan-In**: _number of Activities inputs_
 * **NoO/Fan-Out**: _number of Activities outputs_
 * **Lenght**: _Activities lenght_ (number of activities)
