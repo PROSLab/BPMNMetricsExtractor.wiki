@@ -7,6 +7,8 @@ This type of metrics is useful to have an **in-depth analysis** of the model, ex
 
 For this, and beacuse all of those metrics are derived from the works of BPM experts from all over the world, we will be dividing them according to their author.
 * [**Applying software metrics to evaluate business process models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-%28Advanced-Metrics-Extractor%29/_edit#metrics-from-applying-software-metrics-to-evaluate-business-process-models)
+* [**Control-flow complexity measurement of processes and weyuker’s properties**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-control-flow-complexity-measurement-of-processes-and-weyukers-properties)
+* [**Metrics from "A Discourse on Complexity of Process Models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-%28Advanced-Metrics-Extractor%29/_edit#metrics-from-a-discourse-on-complexity-of-process-models)
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
