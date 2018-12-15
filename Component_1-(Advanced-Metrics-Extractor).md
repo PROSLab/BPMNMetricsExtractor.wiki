@@ -9,7 +9,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**Applying software metrics to evaluate business process models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-applying-software-metrics-to-evaluate-business-process-models)
 * [**Control-flow complexity measurement of processes and weyuker’s properties**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-control-flow-complexity-measurement-of-processes-and-weyukers-properties)
 * [**A Discourse on Complexity of Process Models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-a-discourse-on-complexity-of-process-models)
-* [**Prediction Models for BPMN Usability and Maintainability**]()
+* [**Prediction Models for BPMN Usability and Maintainability**]
 * [**Quality metrics for business process modeling**]
 
 ## Metrics from "Applying software metrics to evaluate business process models"
@@ -98,6 +98,10 @@ This paper presents the number of Sequence Flows metrics, that is equal to the N
 ## Metrics from " Quality metrics for business process modeling"
 *by Khlif W, Makni L, Zaaboub N, Ben-Abdallah H (2009, doi = {10.1007/978-3-540-69534-9\_36})*
 
-
+The Cross Connectivity metric is used to "measure the strength of the links between process model elements", so to measure the complexity of the mental operations that the reader of the model has to do in order to understand it. It is based on the "weakest-link metaphor", thus what counts the most it's the hardest part to understand in the model. A lower CC value means that they are more prone to include errore, because they are harder to understand.
+To get to this value, first we calculate the weight of every node in the model. Given the value *d* to represent the degree of the node (the number of incoming and outgoing flows of the node):
+* if the node is an Exclusive Gateway, its weight is `1/d`; 
+* if it's an Inclusive Gateway, its weight is `(1 / 2^d - 1) + ((2^d - 2) / (2^d - 1)) * 1 / d; `
+* otherwise, it is 1.
 
 * **CC**: _Cross-Connectivity_
