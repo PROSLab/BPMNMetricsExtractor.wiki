@@ -10,6 +10,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**Control-flow complexity measurement of processes and weyuker’s properties**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-control-flow-complexity-measurement-of-processes-and-weyukers-properties)
 * [**A Discourse on Complexity of Process Models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-a-discourse-on-complexity-of-process-models)
 * [**Prediction Models for BPMN Usability and Maintainability**]
+* [**On a quest for good process models: the cross-connectivity metric**]
 * [**Quality metrics for business process modeling**]
 
 ## Metrics from "Applying software metrics to evaluate business process models"
@@ -95,8 +96,8 @@ The last metric discussed in the paper is the NOF, the number of archs present i
 This paper presents the number of Sequence Flows metrics, that is equal to the NOF metric, and that is already extracted by the Basic Metrics Extractor.
 * **TNSF**: _total number of Sequence Flows_
 
-## Metrics from " Quality metrics for business process modeling"
-*by Khlif W, Makni L, Zaaboub N, Ben-Abdallah H (2009, doi = {10.1007/978-3-540-69534-9\_36})*
+## Metrics from "On a quest for good process models: the cross-connectivity metric"
+* Vanderfeesten I, Reijers HA, Mendling J, van der Aalst WM, Cardoso J (2008, doi = {10.1007/978-3-540-69534-9\_36})*
 
 The Cross Connectivity metric is used to "measure the strength of the links between process model elements", so to measure the complexity of the mental operations that the reader of the model has to do in order to understand it. It is based on the "weakest-link metaphor", thus what counts the most it's the hardest part to understand in the model. A lower CC value means that they are more prone to include errore, because they are harder to understand.
 To get to this value, first we calculate the *weight of every node* in the model. Given the value *d* to represent the degree of the node (the number of incoming and outgoing flows of the node):
@@ -123,3 +124,6 @@ Eventually, with the values of the connections between every pair of nodes in th
 `CC = Sum[n1,n2∈N]V(n1, n2) / (|N| · (|N| − 1))`
 
 * **CC**: _Cross-Connectivity_
+
+## Metrics from " Quality metrics for business process modeling"
+*by Khlif W, Makni L, Zaaboub N, Ben-Abdallah H (2009)*
