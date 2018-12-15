@@ -59,11 +59,13 @@ Those metrics are based on four values. We report their original meaning and the
 * *n2* = number of unique operands => number of unique data variables
 * *N1* = total number of operator occurrences => total number of activities and control-flow elements
 * *N2* = total number of operand occurrences => total number of data variables
+
 From those numbers, we can get to the Halstead-based Process Complexity (HPC) measures for process' length, volume and 
 difficulty. They are calculated as follows:
 * Process Length: N = n1*log2(n1) + n2*log2(n2)
 * Process Volume: V = (N1+N2)*log2(n1+n2)
 * Process Difficulty: D = (n1/2)*(N2/n2)
+
 Thus we get three metrics:
 * **HPC_D**: _Halstead-based Process Complexity (process difficulty)_
 * **HPC_N**: _Halstead-based Process Complexity (process lenght)_
