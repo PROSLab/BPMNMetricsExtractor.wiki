@@ -44,10 +44,10 @@ The last four of Rolón's metrics measure various kind of **proportions** betwee
 
 
 
-## Cardoso's Metrics
+## Metrics from "Control-flow complexity measurement of processes and weyuker’s properties"
+### by J. Cardoso (2007, doi = {10.1007/11837862\_13})
 Cardoso's first metric is the Control-Flow Complexity. It represents a weighted sum of all connectors that are used in a process model. In particular, every Exclusive (split) Gateway's value corresponds to the number of outgoing flows; every Inclusive (split) Gateway's value corresponds to 2^n - 1, where n is the number of outgoing flows; every Parallel (split) Gateway's value corresponds to 1. The other types of Gateway are not covered in the original source, so they haven't been considered. 
 The complexity value affects the readbility, the maintanability, the reliability and other proprieties of the model.
-(J. Cardoso (2007) Control-flow complexity measurement of processes and weyuker’s properties.)
 * **CFC**: _control-flow Complexity_
 
 Three other Cardoso's metrics are based on the number of Activities and Gateways in the model.
@@ -56,7 +56,7 @@ Three other Cardoso's metrics are based on the number of Activities and Gateways
 * **NOAJS**: _number of Activities, Joins and Splits_
 
 Three Cardoso's metrics are based on the works of Halstead, whose measures are among the most important in the field of software complexity. 
-Those metrics are based on four values:
+Those metrics are based on four values. We report their original meaning and the meaning in the BPMN field:
 * n1 = number of unique operators => number of unique activities and control-flow elements
 * n2 = number of unique operands => number of unique data variables
 * N1 = total number of operator occurrences => total number of activities and control-flow elements
