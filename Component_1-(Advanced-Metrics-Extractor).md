@@ -9,6 +9,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**Applying software metrics to evaluate business process models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-applying-software-metrics-to-evaluate-business-process-models)
 * [**Control-flow complexity measurement of processes and weyuker’s properties**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-control-flow-complexity-measurement-of-processes-and-weyukers-properties)
 * [**A Discourse on Complexity of Process Models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-a-discourse-on-complexity-of-process-models)
+* [**Prediction Models for BPMN Usability and Maintainability**]()
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
@@ -79,12 +80,20 @@ The paper also discusses about a software complexity metric that is based on the
 ``IC = Length * (number of inputs * number of ouputs)^2``
 
 During the calculation of a software's complexity, length represents the number lines of code (LOC), and the number of inputs/outputs are represent the the flows of local information entering/leaving.
-For BPM model instead, the length of an activity is 1 if it is a black box, while it is represented by its LOC if it's a white box (we always consider activities as white box, so length is actually the same as the number of activities in the model): the fan-in/out are the number of Data Input/Output Associations.
+For BPM models instead, the length of an activity is 1 if it is a black box, while it is represented by its LOC if it's a white box (we always consider activities as white box, so length is actually the same as the number of activities in the model): the fan-in/out are the number of Data Input/Output Associations.
 The four metrics that we obtain are: 
 * **NoI**: _number of Activities inputs (Fan-In)_
 * **NoO**: _number of Activities outputs (Fan-Out)_
 * **Lenght**: _Activities lenght_ (number of activities)
 * **IC**: _Interface Complexity of Activities_
 
-
+The last metric discussed in the paper is the NOF, the number of archs present in the model.
 * **NOF**: _number of Control Flow connections (number of archs)_
+
+## Metrics from "Prediction Models for BPMN Usability and Maintainability"
+*by Rolón E, Sanchez L, Garcia F, Ruiz F, Piattini M, Caivano D, Visaggio G (2009, doi = {10.1007/11837862\_13}*
+
+This paper presents the number of Sequence Flows metrics, that is equal to the NOF metric, and that is already extracted by the Basic Metrics Extractor.
+* **TNSF**: _total number of Sequence Flows_
+
+##
