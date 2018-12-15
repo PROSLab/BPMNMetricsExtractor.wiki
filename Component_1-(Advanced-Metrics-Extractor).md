@@ -103,12 +103,23 @@ To get to this value, first we calculate the *weight of every node* in the model
 * if the node is an Exclusive Gateway, its weight is `1/d`; 
 * if it's an Inclusive Gateway, its weight is `(1 / 2^d - 1) + ((2^d - 2) / (2^d - 1)) * 1 / d; `
 * otherwise, it is 1
+
 The paper does not explicitly take into consideration every form of BPM Element, so we decided to give the type of nodes that were not nominated a weight of 1.
 After we got the weight of every node, we proceed to calculate the *weight of the arcs*.
 The weight of an arc is given by the product of the weight of his source node and the weight of his target node.
+
 `W(a) = w(src(a)) · w(dest(a))`
-With the weight of every arc in the model, we can obtain the *value of every path*. A path is the sequence of arcs that should be followed to get from a node n1 to a node n2. Its value is the product of the weights of every arc in the path. 
+
+With the weight of every arc in the model, we can obtain the *value of every path*. A path is the sequence of arcs that should be followed to get from a node n1 to a node n2. Its value is the product of the weights of every arc in the path.
+ 
 `v(p) = W(a1) ·W(a2) · ... ·W(ax)`
 
+The _value of a connection_ between any given pair of node n1 and n2 is given by the maximum value of the set of paths from node n1 to node n2. In the case where the nodes are not connected, the value of the connection is 0.
+
+`V (n1, n2) = max[p∈Pn1,n2]v(p)`
+
+Eventually, with the values of the connections between every pair of nodes in the model, we can obtain the Cross-Connectivity value. It is defined as follow:
+
+`CC = Sum[n1,n2∈N]V(n1, n2) / (|N| · (|N| − 1))`
 
 * **CC**: _Cross-Connectivity_
