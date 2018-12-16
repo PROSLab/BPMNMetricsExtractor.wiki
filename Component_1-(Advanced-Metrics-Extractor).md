@@ -16,6 +16,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**Cohesion and coupling metrics for workflow process design**]
 * [**Finding a complexity measure for business process models**]
 * [**Metrics for Process Models**]
+* [**What makes process models understandable?**]
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
@@ -215,9 +216,47 @@ The depth λ(n) of a node is the minimum between its two depths, and the depth ^
 * **^**: _depth_
 
 ### Connector Interplay Metrics
+The Connector Mismatch metric gives the number of gateways' mismatches in the model. Of course, a model with an high Connector Mismatch value is likely to include more errors, because of the possible problems that can be generated with the handling of the tokens.
 * **MM**: _connector mismatch_
+
+The Connector Heterogeneity metrics gives the entropy over the connector types; in other words, it refers to how much different type of gateways are used in the model. An higher Connector Heterogeneity can lead to higher chances of mismatches, thus more errors.
+This value can be obtained as follows: 
+
+`CH(G) = −SUM[g∈{and,xor,or}] p(g) * log3(p(g))`, where _p_ is the frequency of presence of the gateway
+
 * **CH**: _connector heterogeneity_
+
+### Cyclicity Metrics
+The Cyclicity Metrics relates to the number of nodes in cycles eventually present in the model.
+It is given by: 
+
+CYC = |Nc|/|N|, where Nc are the number of nodes that are part of cycles and N is the number of nodes.
+
+In a model with no cycle, the CYC value is 0. An higher value means an higher risk of errors.
 * **CYC**: _cyclicity_
+
+### Concurrency Metrics
+The Token Split metric sums the outgoing flows of Inclusive and Parallel Gateways, those being the only gateways that can originate concurrency in a model, and then decreases the result by one.
+
+`SUM[c∈Cor∪Cand]dout(n) − 1`, where _dout_ is the number of outgoing flows of a node.
+
+A model with higher concurrency value is more likely to have errors. 
 * **TS**: _concurrency_
 
+## Metrics from "What makes process models understandable?"
+*by Mendling J, Reijers HA, Cardoso J (2007, doi = {10.1007/978-3-540-75183-0\_4}), contained in Business Process
+Management, by Gustavo Alonso and Peter Dadam, Michael Rosemann (Eds.)*
 
+The Average Connector Degree is defined as the average incoming and outgoing sequence flows of all gateways and activities with at least two incoming or outgoing sequence flows.
+* **ACD**: _Average Connector Degree or Average Gayeway Degree_
+
+The Maximum Connector Degree is defined as the sum of the incoming and outgoing sequence flows of the gateway or activity with the most incoming and outgoing sequence flows.
+* **MCD**: _Maximum Degree of a Connector or Maximum Gateway Degree_
+
+## Metrics from "Complexity metrics for Workflow nets"
+*by Lassen KB, van der Aalst WM (2009, doi  = {10.1016/j.infsof.2008.08.005})*
+
+
+
+* **ECaM**: _Extended Cardoso Metric_
+* **ECyM**: _Extended Cyclomatic Metric_
