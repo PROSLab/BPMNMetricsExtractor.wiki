@@ -137,7 +137,7 @@ The ICP and the ECP are given by the sum of every outgoing/incoming flow of each
 * **ICP**: _Imported Coupling of a Process_
 * **ECP**: _Exported Coupling of a Process_
 
-##Metrics from "Adopting the Cognitive Complexity Measure for Business Process Models"
+## Metrics from "Adopting the Cognitive Complexity Measure for Business Process Models"
 *by Gruhn V, Laue R (2006, doi = {10.1109/COGINF.2006.365702})*
 
 This paper, as others that we have covered, wants to provide a metric that can measure the understandability and the maintainability of a Business Process Model. For this, the authors use as a base studies made on the cognitive weights of programming's basic control structures, and adapt them to BPMN structures, to obtain the Cognitive Weight metric.
@@ -205,6 +205,7 @@ The Sequentialityrepresents the presence of simple consecutive nodes in the mode
 It can be obtained as follows:
 
 `Ξ(G) = |A ∩ {(T × T )}| / |A|` -> number of arcs between noneconnector nodes divided by the number of arcs
+
 If every arc connects only non-connector nodes, the Sequentiality is 1.
 * **Ξ(G)**: _sequentiality_
 
