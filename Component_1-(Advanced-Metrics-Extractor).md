@@ -280,5 +280,12 @@ The Perfect Square Metrics, quoting the paper, is defined as follows: "given a s
 ## Metrics from "Investigating layout complexity"
 *by Comber T, Maltby JR (1996)*
 
+This metric aims to measure the complexity of the model's graphical layout. It is based on Bonsiepe's Technique, that consists in drawing contour lines around every type of object, getting the complexity value C with the proportion of the objects in each class. It is obtained as follows:
+`C = -N SUM[i = 1]p_i * log2(p_i) and p_i = n_i / n`
 
+where:
+* N = total number of objects (widths or heights, distance from top or side of page)
+* n = number of classes (number of unique widths, heights or distances)
+* n_i = number of objects in the ith class
+* p_i = proportion of the ith class
 * **Layout_complexity**
