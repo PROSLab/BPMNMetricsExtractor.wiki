@@ -99,7 +99,7 @@ This paper presents the number of Sequence Flows metrics, that is equal to the N
 * **TNSF**: _total number of Sequence Flows_
 
 ## Metrics from "On a quest for good process models: the cross-connectivity metric"
-*Vanderfeesten I, Reijers HA, Mendling J, van der Aalst WM, Cardoso J (2008, doi = {10.1007/978-3-540-69534-9\_36})*
+*by Vanderfeesten I, Reijers HA, Mendling J, van der Aalst WM, Cardoso J (2008, doi = {10.1007/978-3-540-69534-9\_36})*
 
 The Cross Connectivity metric is used to "measure the strength of the links between process model elements", so to measure the complexity of the mental operations that the reader of the model has to do in order to understand it. It is based on the "weakest-link metaphor", thus what counts the most it's the hardest part to understand in the model. A lower CC value means that they are more prone to include errore, because they are harder to understand.
 To get to this value, first we calculate the *weight of every node* in the model. Given the value *d* to represent the degree of the node (the number of incoming and outgoing flows of the node):
@@ -161,9 +161,15 @@ The Nesting Depth of a node is "the number of decisions in the control flow that
 * **MaxND**: _Maximum nesting depth_
 * **MeanND**: _Mean nesting depth_
 
-##Metrics from "Cohesion and coupling metrics for workflow process design"
+## Metrics from "Cohesion and coupling metrics for workflow process design"
 *by Reijers HA, Vanderfeesten IT (2004, doi = {10.1007/978-3-540-25970-1\_19})*
 
+"The coupling metric determines the number of related activities for each activity."
+It is given by the number of activities that are connected by a sequence flow to another activity, divided by the number of activities present in the model times the maximal number of activities' coupling (activities - 1)
 
+`Sum[s,t∈T]connected(s, t) / (|T|*(|T|-1)), where T is the set of the activities in the model`
 
 * **CP**: _Coupling_
+
+## Metrics from ""
+*by *
