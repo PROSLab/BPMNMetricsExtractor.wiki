@@ -11,6 +11,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**A Discourse on Complexity of Process Models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-a-discourse-on-complexity-of-process-models)
 * [**Prediction Models for BPMN Usability and Maintainability**]
 * [**On a quest for good process models: the cross-connectivity metric**]
+* [**Adopting the Cognitive Complexity Measure for Business Process Models**]
 * [**Quality metrics for business process modeling**]
 
 ## Metrics from "Applying software metrics to evaluate business process models"
@@ -125,7 +126,7 @@ Eventually, with the values of the connections between every pair of nodes in th
 
 * **CC**: _Cross-Connectivity_
 
-## Metrics from " Quality metrics for business process modeling"
+## Metrics from "Quality metrics for business process modeling"
 *by Khlif W, Makni L, Zaaboub N, Ben-Abdallah H (2009)*
 
 The aim of the paper is to provide an adaptation of OO Software metrics for BPMN models. Besides some metric that we already covered, like the Halstead-based ones or the IC, the paper provides the definitions for the Imported Coupling of a Process and the Exported Coupling of a Process. Those metrics are used to provide a quality value that represents the coupling of a model.
@@ -133,11 +134,13 @@ The ICP and the ECP are given by the sum of every outgoing/incoming flow of each
 * **ICP**: _Imported Coupling of a Process_
 * **ECP**: _Exported Coupling of a Process_
 
+##Metrics from "Adopting the Cognitive Complexity Measure for Business Process Models"
+*by Gruhn V, Laue R (2006, doi = {10.1109/COGINF.2006.365702})*
+
+* **W**: _Cognitive Weight_
+
 ## Metrics from "Complexity metrics for business process models"
 *by Gruhn V, Laue R (2006)*
 
-
-
-* **W**: _Cognitive Weight_
 * **MaxND**: _Maximum nesting depth_
 * **MeanND**: _Mean nesting depth_
