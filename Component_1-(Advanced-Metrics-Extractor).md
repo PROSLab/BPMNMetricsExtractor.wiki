@@ -14,6 +14,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**Adopting the Cognitive Complexity Measure for Business Process Models**]
 * [**Quality metrics for business process modeling**]
 * [**Cohesion and coupling metrics for workflow process design**]
+* [**Finding a complexity measure for business process models**]
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
@@ -171,5 +172,9 @@ It is given by the number of activities that are connected by a sequence flow to
 
 * **CP**: _Coupling_
 
-## Metrics from ""
-*by *
+## Metrics from "Finding a complexity measure for business process models"
+*by Latva-Koivisto AM (2001)*
+
+
+
+* **CNC**: _Coefficient of Network Complexity or Connectivity coefficient_
