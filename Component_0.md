@@ -246,7 +246,7 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 
 ## Data related metrics
 
-During the execution a Business Process, _data may be produced_. **Data Objects** _provide information about what Activities require to be performed and/or what they produce.
+During the execution a Business Process, _data may be produced_. **Data Objects** _provide information about what Activities require to be performed and/or what they produce._
 
 The _basic metrics_ implemented by the **Basic Metrics Extractor** for this category are:
 
