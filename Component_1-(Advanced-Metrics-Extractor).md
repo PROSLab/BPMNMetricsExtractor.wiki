@@ -178,3 +178,16 @@ It is given by the number of activities that are connected by a sequence flow to
 
 
 * **CNC**: _Coefficient of Network Complexity or Connectivity coefficient_
+
+## Metrics from "Metrics for Process Models"
+*by Jan Mendling (2008), chapter 4*
+
+* **Sn**: _size_
+* **Ξ(G)**: _sequentiality_
+* **diam**: _diameter_
+* **^**: _depth_
+* **MM**: _connector mismatch_
+* **CH**: _connector heterogeneity_
+* **CYC**: _cyclicity_
+* **TS**: _concurrency_
+* **Δ(G)**: _density_
