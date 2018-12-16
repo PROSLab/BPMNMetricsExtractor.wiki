@@ -17,6 +17,9 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**Finding a complexity measure for business process models**]
 * [**Metrics for Process Models**]
 * [**What makes process models understandable?**]
+* [**Complexity metrics for workflow nets**]
+* [**Proposal of square metrics for measuring business process model complexity**]
+* [**Investigating layout complexity**]
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
@@ -256,7 +259,26 @@ The Maximum Connector Degree is defined as the sum of the incoming and outgoing 
 ## Metrics from "Complexity metrics for Workflow nets"
 *by Lassen KB, van der Aalst WM (2009, doi  = {10.1016/j.infsof.2008.08.005})*
 
-
-
+The authors of this paper base their work on representing BP models as Petri Nets. 
+As such, the Extended Cardoso Metrics is the same as the Control-Flow Complexity metric, but applied to Petri Nets. This, in our case, doesn't actually change anything, so they have the same values. This metric "penalizes each state by how
+many direct successor states it induces", thus obtaining a value that is linked to the model's complexity.
 * **ECaM**: _Extended Cardoso Metric_
+
+The Extended Cyclomatic Metrics is given by the number of Sequence Flows minus the number of Flow Nodes plus the number of strongly connected components in the model. We obtain this last value applying Tarjan's Algorithm for Strongly Connected Components. The aim of this metric is to evaluate the complexity of the behaviour that the model exhibits, "considering which states can the process be in and what transitions may occur".
 * **ECyM**: _Extended Cyclomatic Metric_
+
+## Metrics from "Proposal of square metrics for measuring business process model complexity"
+*by Kluza K, Nalepa GJ (2012)*
+
+The aim of the next two metrics is to provide metrics that take into account the types of process elements and their number, as opposed to the more simple ones.
+The Durfee Square Metric "equals d if there are d types of elements which occur at least d times in the model (each), and the other types of elements occur no more than d times (each)".
+* **DSM**: _Durfee Square Metric_
+
+The Perfect Square Metrics, quoting the paper, is defined as follows: "given a set of element types ranked in decreasing order of the number of their instances, the PSM is the (unique) largest number such that the top p types occur (together) at least p^2 times".
+* **PSM**: _Perfect Square Metric_
+
+## Metrics from "Investigating layout complexity"
+*by Comber T, Maltby JR (1996)*
+
+
+* **Layout_complexity**
