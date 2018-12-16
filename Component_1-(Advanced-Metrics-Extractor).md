@@ -195,13 +195,15 @@ The Diameter of a model is "the length of the longest path from a start node to 
 * **diam**: _diameter_
 
 ### Density Metrics 
-The Density of a model is directly proportional to its error probability. It can be obtained by the number of archs (flows) divided by the number of nodes times the number of nodes minus 1
+The Density of a model is directly proportional to its error probability. It can be obtained by the number of archs (flows) divided by the number of nodes times the number of nodes minus 1.
+
 `Δ(G) = |A| / (|N| * (|N| - 1)), where A is the set of the archs and N the set of the nodes`
 * **Δ(G)**: _density_
 
 ### Partitionability Metrics
 The Sequentialityrepresents the presence of simple consecutive nodes in the model, this being the easiest structure that a model can possibly present. A process with high Sequentiality should be less likely prone to have errors.
 It can be obtained as follows:
+
 `Ξ(G) = |A ∩ {(T × T )}| / |A|` -> number of arcs between noneconnector nodes divided by the number of arcs
 If every arc connects only non-connector nodes, the Sequentiality is 1.
 * **Ξ(G)**: _sequentiality_
