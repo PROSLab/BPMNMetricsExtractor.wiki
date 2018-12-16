@@ -20,6 +20,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**Complexity metrics for workflow nets**]
 * [**Proposal of square metrics for measuring business process model complexity**]
 * [**Investigating layout complexity**]
+* [**Guidelines on the aesthetic quality of UML class diagrams**]
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
@@ -290,5 +291,10 @@ where:
 * n_i = number of objects in the ith class
 * p_i = proportion of the ith class
 
-Thus we get the Layou Complexity metric.
+Thus we get the Layout Complexity metric.
 * **Layout_complexity**
+
+## Metrics from "Guidelines on the aesthetic quality of UML class diagrams"
+*by Eichelberger H, Schmid K (2009, doi = {10.1016/j.infsof.2009.04.008})* 
+
+* **Layout_measure**
