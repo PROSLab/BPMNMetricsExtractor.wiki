@@ -1,6 +1,6 @@
 # JSON Encoder and MySqlInterface
 
-**Component 2** ( _JSONEncoder and MysqlInterface_ from now on) is used to initialize a **JSON** file, which will be filled with all the metrics extracted from the BPMN model by the **Basic Metrics Extractor** and the **Advanced Metrics Extractor**, and to save those metrics into a MySql database.
+**Component 2** ( _JSONEncoder_ and _MysqlInterface_ from now on) is used to initialize a **JSON** file, which will be filled with all the metrics extracted from the BPMN model by the **Basic Metrics Extractor** and the **Advanced Metrics Extractor**, and to save those metrics into a MySql database.
 
 ## JSON Encoder
 A first initialization of the _JSON file_ ensures that all the _metrics_ extracted are kept organized in different sections, that will allow the _extractors_ to insert all the data contained in the _JSON file_ right into the _database_ without further computational efforts.
