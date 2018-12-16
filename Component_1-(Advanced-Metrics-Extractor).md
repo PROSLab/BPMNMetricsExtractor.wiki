@@ -137,6 +137,17 @@ The ICP and the ECP are given by the sum of every outgoing/incoming flow of each
 ##Metrics from "Adopting the Cognitive Complexity Measure for Business Process Models"
 *by Gruhn V, Laue R (2006, doi = {10.1109/COGINF.2006.365702})*
 
+This paper, as others that we have covered, wants to provide a metric that can measure the understandability, the maintainability of a Business Process Model. For this, the authors use as a base studies made on the cognitive weights of programming's basic control structures, and adapt them to BPMN structures, to obtain the Cognitive Weight metric.
+According to the paper, there are 9 type of structures that can be found in a model, and every one has a different weight:
+* _Sequence_: a sequence of simple consecutive steps. Weight: 1
+* _Exlusive Choice 1_: Exclusive split Gateways with 2 branches -> Weight: 2 
+* _Exclusive Choice 2_: Exclusive split Gateways with more than 2 branches -> Weight: 3
+* _Parallel Split and Synchronization:_ Parallel Gateways -> Weight: 4
+* _Multiple Choice and Synchonizing Merge:_ Inclusive Gateways -> Weight: 7
+* _User-define Function:_ Subprocesses -> Weight: 2
+* _Multiple Instances Patterns:_ Multiple Instance Loop Characteristics -> Weight: 6
+* _Cancel Activity_: 
+
 * **W**: _Cognitive Weight_
 
 ## Metrics from "Complexity metrics for business process models"
