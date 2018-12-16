@@ -137,8 +137,8 @@ The ICP and the ECP are given by the sum of every outgoing/incoming flow of each
 ##Metrics from "Adopting the Cognitive Complexity Measure for Business Process Models"
 *by Gruhn V, Laue R (2006, doi = {10.1109/COGINF.2006.365702})*
 
-This paper, as others that we have covered, wants to provide a metric that can measure the understandability, the maintainability of a Business Process Model. For this, the authors use as a base studies made on the cognitive weights of programming's basic control structures, and adapt them to BPMN structures, to obtain the Cognitive Weight metric.
-According to the paper, there are 9 type of structures that can be found in a model, and every one has a different weight:
+This paper, as others that we have covered, wants to provide a metric that can measure the understandability and the maintainability of a Business Process Model. For this, the authors use as a base studies made on the cognitive weights of programming's basic control structures, and adapt them to BPMN structures, to obtain the Cognitive Weight metric.
+According to the paper, there are 8 type of structures that can be found in a model, and every one of them has a different weight:
 * _Sequence_: a sequence of simple consecutive steps. Weight: 1
 * _Exlusive Choice 1_: Exclusive split Gateways with 2 branches -> Weight: 2 
 * _Exclusive Choice 2_: Exclusive split Gateways with more than 2 branches -> Weight: 3
@@ -146,12 +146,17 @@ According to the paper, there are 9 type of structures that can be found in a mo
 * _Multiple Choice and Synchonizing Merge:_ Inclusive Gateways -> Weight: 7
 * _User-define Function:_ Subprocesses -> Weight: 2
 * _Multiple Instances Patterns:_ Multiple Instance Loop Characteristics -> Weight: 6
-* _Cancel Activity_: 
-
+* _Cancel Activity:_ Cancel Events -> Weight: 1
+According to the paper, there would also be another type of structure, the Cancel Case, a cancellation that deactivates all elements within another part of the model. We could't find anything like this in the BPMN notation, so we decided to not implement it.
+The sum of each weight of every structure present in the model is it's Cognitive Weight value.
 * **W**: _Cognitive Weight_
 
 ## Metrics from "Complexity metrics for business process models"
 *by Gruhn V, Laue R (2006)*
 
+The Nesting Depth of a node is "the number of decisions in the control flow that are necessary to perform this action". The authors of the paper state that this value can affect the overall complexity of the model: the greater the nesting depth, the greater is the complexity. This leads us to the two metrics presented in the paper: the Maximum Nesting Depth and the Mean Nesting Depth. For their implementation, we chose to increment the value of the Nesting Depth only in the case of Exclusive and Complex Gateway, and, as this eventuality is not covered in the paper, we decided that, in the case of a node with more than one path that yields a different Nesting Depth value, the adopted value is the minimum among them.
+
 * **MaxND**: _Maximum nesting depth_
 * **MeanND**: _Mean nesting depth_
+
+##
