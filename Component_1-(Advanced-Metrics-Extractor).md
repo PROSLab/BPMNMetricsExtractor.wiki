@@ -15,6 +15,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**Quality metrics for business process modeling**]
 * [**Cohesion and coupling metrics for workflow process design**]
 * [**Finding a complexity measure for business process models**]
+* [**Metrics for Process Models**]
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
@@ -182,12 +183,38 @@ It is given by the number of activities that are connected by a sequence flow to
 ## Metrics from "Metrics for Process Models"
 *by Jan Mendling (2008), chapter 4*
 
+This book is probabily the most complete and precise of sources concerning BPMN models' analysis and metrics; some of what we could consider the "main" metrics come indeed from this book. 
+It is mostly based on viewing and analysing BPMN models as graph, thus some degree of Graph Theory is obviously involved.
+We'll divide them following the same structure of the book (and thus of our classes).
+
+### Size Metrics
+The Size of a model is simply the number of nodes that are present in it. A model with a larger size than others is more likely to contain a greater number of error than those other ones.
 * **Sn**: _size_
-* **Ξ(G)**: _sequentiality_
+
+The Diameter of a model is "the length of the longest path from a start node to an end node". As for the Size, a model with a greater diameter is more likely to contain errors than others with smaller diamters.
 * **diam**: _diameter_
+
+### Density Metrics 
+The Density of a model is directly proportional to its error probability. It can be obtained by the number of archs (flows) divided by the number of nodes times the number of nodes minus 1
+`Δ(G) = |A| / (|N| * (|N| - 1)), where A is the set of the archs and N the set of the nodes`
+* **Δ(G)**: _density_
+
+### Partitionability Metrics
+The Sequentialityrepresents the presence of simple consecutive nodes in the model, this being the easiest structure that a model can possibly present. A process with high Sequentiality should be less likely prone to have errors.
+It can be obtained as follows:
+`Ξ(G) = |A ∩ {(T × T )}| / |A|` -> number of arcs between noneconnector nodes divided by the number of arcs
+If every arc connects only non-connector nodes, the Sequentiality is 1.
+* **Ξ(G)**: _sequentiality_
+
+The Depth of a node _n_ is based on two values: the in-depth value λin(n) and the out-depth value λout(n).
+They represent respectively the number of split nodes less the number of join node, and viceversa, that have to be visited in order to get to n. Of course, the in-depth value is based on the value of the predecessor's node, and the out-depth and the one of its successor. 
+The depth λ(n) of a node is the minimum between its two depths, and the depth ^ of a model is the maximum depth among the ones of his nodes. The higher the depth, higher the probability of errors in the model.
 * **^**: _depth_
+
+### Connector Interplay Metrics
 * **MM**: _connector mismatch_
 * **CH**: _connector heterogeneity_
 * **CYC**: _cyclicity_
 * **TS**: _concurrency_
-* **Δ(G)**: _density_
+
+
