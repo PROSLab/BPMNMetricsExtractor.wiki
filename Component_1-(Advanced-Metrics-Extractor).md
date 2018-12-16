@@ -13,6 +13,7 @@ For this, and beacuse all of those metrics are derived from the works of BPM exp
 * [**On a quest for good process models: the cross-connectivity metric**]
 * [**Adopting the Cognitive Complexity Measure for Business Process Models**]
 * [**Quality metrics for business process modeling**]
+* [**Cohesion and coupling metrics for workflow process design**]
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
@@ -147,6 +148,7 @@ According to the paper, there are 8 type of structures that can be found in a mo
 * _User-define Function:_ Subprocesses -> Weight: 2
 * _Multiple Instances Patterns:_ Multiple Instance Loop Characteristics -> Weight: 6
 * _Cancel Activity:_ Cancel Events -> Weight: 1
+
 According to the paper, there would also be another type of structure, the Cancel Case, a cancellation that deactivates all elements within another part of the model. We could't find anything like this in the BPMN notation, so we decided to not implement it.
 The sum of each weight of every structure present in the model is it's Cognitive Weight value.
 * **W**: _Cognitive Weight_
@@ -159,4 +161,9 @@ The Nesting Depth of a node is "the number of decisions in the control flow that
 * **MaxND**: _Maximum nesting depth_
 * **MeanND**: _Mean nesting depth_
 
-##
+##Metrics from "Cohesion and coupling metrics for workflow process design"
+*by Reijers HA, Vanderfeesten IT (2004, doi = {10.1007/978-3-540-25970-1\_19})*
+
+
+
+* **CP**: _Coupling_
