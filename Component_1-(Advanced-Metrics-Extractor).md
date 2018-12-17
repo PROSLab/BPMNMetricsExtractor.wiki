@@ -311,4 +311,6 @@ where:
 * nr = number of non-rectilinear sequence flows
 * os = number of overlapping shapes
 
+Hence we get the Layout Measure metric.
+
 * **Layout_measure**
