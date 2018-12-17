@@ -26,7 +26,7 @@ As it is shown in the [Architecture](https://github.com/PROSLab/BPMN_Metadata_Ex
 ```
 The _Header_ section contains the following fields:
 
-```Java
+```JavaScript
 {
 "Creation_Date":,
 "Creation_Time":,
@@ -40,7 +40,7 @@ The _id_ is really important because it will serve as a primary key in the datab
 As their names suggests, the _Basic_Metrics_ and the _Advanced_Metrics_ section of the _JSON file_ contain all the extracted metrics divided by their respective type.
 Since the extracted _metrics_ are more than _240_ altogether, we will report only few of them just to show the structure of these sections:
 
-```Java
+```JavaScript
 {
 "NT":,
 "NCD":,
