@@ -300,4 +300,14 @@ Thus we get the Layout Complexity metric.
 ## Metrics from "Guidelines on the aesthetic quality of UML class diagrams"
 *by Eichelberger H, Schmid K (2009, doi = {10.1016/j.infsof.2009.04.008})* 
 
+The purpose of this metric is to give the model a measure based on its understability and readability, the higher the value is, the harder it will be for an external user to read the model in a correct way.
+
+The metric is calculated in the following way:
+`Layout_measure = ni + nr + os`
+
+where:
+* ni = number of intersecting sequence flows
+* nr = number of non-rectilinear sequence flows
+* os = number of overlapping shapes
+
 * **Layout_measure**
