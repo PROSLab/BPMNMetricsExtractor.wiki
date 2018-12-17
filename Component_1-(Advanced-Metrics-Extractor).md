@@ -1,32 +1,32 @@
 # Advanced Metrics Extractor 
 
-Component 1 ( _Advanced Metrics Extractor_ from now on) is used in order to extract (more or less) complex information from the input-given BPMN model.
+Component 1 ( _Advanced Metrics Extractor_ from now on) is used in order to extract complex informations from the input-given BPMN model.
 For the project's scope, a metric is defined as **advanced** if it is derived by computations and/or aggregation of basic metrics and on the model's elements.
 
 This type of metrics is useful to have an **in-depth analysis** of the model, exposing a wide variety of informations, ranging from graphs theories related metrics to proportions between model elements.
 
-For this, and beacuse all of those metrics are derived from the works of BPM experts from all over the world, we will be dividing them according to their author.
+For this, and beacuse all of those metrics are derived from the works of BPM experts from all over the world, we will be dividing them according to the papers we used as source for our studies and implementations.
 * [**Applying software metrics to evaluate business process models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-applying-software-metrics-to-evaluate-business-process-models)
 * [**Control-flow complexity measurement of processes and weyuker’s properties**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-control-flow-complexity-measurement-of-processes-and-weyukers-properties)
 * [**A Discourse on Complexity of Process Models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-a-discourse-on-complexity-of-process-models)
-* [**Prediction Models for BPMN Usability and Maintainability**]
-* [**On a quest for good process models: the cross-connectivity metric**]
-* [**Adopting the Cognitive Complexity Measure for Business Process Models**]
-* [**Quality metrics for business process modeling**]
-* [**Cohesion and coupling metrics for workflow process design**]
-* [**Finding a complexity measure for business process models**]
-* [**Metrics for Process Models**]
-* [**What makes process models understandable?**]
-* [**Complexity metrics for workflow nets**]
-* [**Proposal of square metrics for measuring business process model complexity**]
-* [**Investigating layout complexity**]
-* [**Guidelines on the aesthetic quality of UML class diagrams**]
+* [**Prediction Models for BPMN Usability and Maintainability**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-prediction-models-for-bpmn-usability-and-maintainability)
+* [**On a quest for good process models: the cross-connectivity metric**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-on-a-quest-for-good-process-models-the-cross-connectivity-metric)
+* [**Quality metrics for business process modeling**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-quality-metrics-for-business-process-modeling)
+* [**Adopting the Cognitive Complexity Measure for Business Process Models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-adopting-the-cognitive-complexity-measure-for-business-process-models)
+* [**Complexity metrics for business process models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-complexity-metrics-for-business-process-models)
+* [**Cohesion and coupling metrics for workflow process design**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-cohesion-and-coupling-metrics-for-workflow-process-design)
+* [**Finding a complexity measure for business process models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-finding-a-complexity-measure-for-business-process-models)
+* [**Metrics for Process Models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-metrics-for-process-models)
+* [**What makes process models understandable?**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-what-makes-process-models-understandable)
+* [**Complexity metrics for workflow nets**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-complexity-metrics-for-workflow-nets)
+* [**Proposal of square metrics for measuring business process model complexity**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-proposal-of-square-metrics-for-measuring-business-process-model-complexity)
+* [**Investigating layout complexity**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-investigating-layout-complexity)
+* [**Guidelines on the aesthetic quality of UML class diagrams**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-guidelines-on-the-aesthetic-quality-of-uml-class-diagrams)
 
 ## Metrics from "Applying software metrics to evaluate business process models"
 *by Rolón E, Ruiz F, García F, Piattini M (2006)*
 
-(Rolón E, Ruiz F, García F, Piattini M (2006) Applying software metrics to evaluate business process models)
-Some of _Rolón's Metrics_ are the same as some of the metrics extracted by the Basic Metrics Extractor, but, for the sake of completeness, we decided to refer them anyway. There's not much to say about them, as they are already self explanatory.
+Some of the metrics appearing in this paper are the same as some of the metrics extracted by the Basic Metrics Extractor, but, for the sake of completeness, we decided to refer them anyway. There's not much to say about them, as they are already self explanatory.
 * **TNT**: _total number of Tasks_
 * **TNCS**: _total number of Collapsed Subprocess_
 * **TNA**: _total number of Activities_
@@ -38,34 +38,37 @@ Some of _Rolón's Metrics_ are the same as some of the metrics extracted by the 
 * **TNE**: _total number of Events_
 * **TNSF**: _total number of Sequence Flows_
 
-Two of the Rolón's metrics measure the **connectivity** level of precise elements in the model, in particular activities and partecipants (pools). This value is given by the division between the number of the elements and the number of every flows that connects them. 
+Two other metrics measure the **connectivity** level of precise elements in the model, in particular activities and partecipants (pools). This value is given by the division between the number of the elements and the number of every flows that connects them. 
 * **CLA**: _connectivity level between activities_ (TNA/NSFA)
 * **CLP**: _connectivity level between partecipants_ (NMF/NP)
 
-The last four of Rolón's metrics measure various kind of **proportions** between elements of the model.
+The last four metrics measure various kind of **proportions** between elements of the model.
 * **PDOPin**: _proportion of data objects as incoming products and total data objects_ (NDOIn/TNDO)
 * **PDOPout**: _proportion of data objects as outgoing products and total data objects_ (NDOOut/TNDO)
 * **PDOTOut**: _proportion of data objects as outgoing product of activities of the model_ (NDOOut/TNT)
 * **PLT**: _proportion of pools/lanes and activities_ (NL/TNT)
 
-
-
 ## Metrics from "Control-flow complexity measurement of processes and weyuker’s properties"
 *by J. Cardoso (2007, doi = {10.1007/11837862\_13})*
 
-Cardoso's first metric is the Control-Flow Complexity. It represents a weighted sum of all connectors that are used in a process model. In particular, every Exclusive (split) Gateway's value corresponds to the number of outgoing flows; every Inclusive (split) Gateway's value corresponds to 2^n - 1, where n is the number of outgoing flows; every Parallel (split) Gateway's value corresponds to 1. The other types of Gateway are not covered in the original source, so they haven't been considered. 
+Cardoso's first metric is the Control-Flow Complexity. It represents a weighted sum of all connectors that are used in a process model. In particular:
+* every Exclusive (split) Gateway's value corresponds to the number of its outgoing flows; 
+* every Inclusive (split) Gateway's value corresponds to 2^n - 1, where n is the number of its outgoing flows;
+* every Parallel (split) Gateway's value corresponds to 1. 
+
+The other types of Gateway are not covered in the original source, so they haven't been considered. 
 The complexity value affects the readbility, the maintanability, the reliability and other proprieties of the model.
 * **CFC**: _control-flow Complexity_
 
 ## Metrics from "A Discourse on Complexity of Process Models"
 *by J. Cardoso, J. Mendling, G. Neumann, H.A. Reijers (2006, doi = {10.1007/11837862\_13}), contained in Business Process Management Workshops by Johann Eder, Schahram Dustdar (Eds.)*
 
-Three other Cardoso's metrics are based on the number of Activities and Gateways in the model.
+Three metrics of this paper based on the number of Activities and Gateways in the model.
 * **NOA**: _number of Activities_
 * **NOAC**: _number of Activities and Control-Flow_
 * **NOAJS**: _number of Activities, Joins and Splits_
 
-Three Cardoso's metrics are based on the works of Halstead, whose measures are among the most important in the field of software complexity. 
+Three other metrics are based on the works of Halstead, whose measures are among the most important in the field of software complexity.
 Those metrics are based on four values. We report their original meaning and the meaning in the BPMN field:
 * *n1* = number of unique operators => number of unique activities and control-flow elements
 * *n2* = number of unique operands => number of unique data variables
