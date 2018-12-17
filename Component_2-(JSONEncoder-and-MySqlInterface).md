@@ -17,7 +17,7 @@ A first initialization of the _JSON file_ ensures that all the _metrics_ extract
 Another great advantage of having a _JSON file_ initialized is that it provides a way for the **Basic Metrics Extractor** and the **Advanced Metrics Extractor** to gradually save the extracted _metrics_ right into the _JSON file_ as soon as they are computed.
 
 As it is shown in the [Architecture](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture) section of this Wiki, the JSON file is initialized like so: 
-```Java
+```JavaScript
 {
 "Header":{},
 "Basic_Metrics":{},
