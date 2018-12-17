@@ -303,6 +303,7 @@ Thus we get the Layout Complexity metric.
 The purpose of this metric is to give the model a measure based on its understability and readability, the higher the value is, the harder it will be for an external user to read and comprehend the model in a correct way.
 
 The metric is calculated in the following way:
+
 `Layout_measure = ni + nr + os`
 
 where:
