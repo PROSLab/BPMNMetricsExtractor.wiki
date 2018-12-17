@@ -28,7 +28,7 @@ The _Header_ section contains the following fields:
 
 ```Java
 {
-"Creation_Date": ,
+"Creation_Date":,
 "Creation_Time":,
 "File_Name":,
 "id":
@@ -38,11 +38,11 @@ The _Header_ section contains the following fields:
 The _id_ is really important because it will serve as a primary key in the database, it is calculated using a customized hash function that use data taken from the specific _BPMN model_.
 
 As their names suggests, the _Basic_Metrics_ and the _Advanced_Metrics_ section of the _JSON file_ contain all the extracted metrics divided by their respective type.
-Since the extracted _metrics_ are more than _240_ altogether, we are going to report only few of them just to show the structure of these sections:
+Since the extracted _metrics_ are more than _240_ altogether, we will report only few of them just to show the structure of these sections:
 
 ```Java
 {
-"NT": ,
+"NT":,
 "NCD":,
 "NDOin":,
 "NDOout":,
