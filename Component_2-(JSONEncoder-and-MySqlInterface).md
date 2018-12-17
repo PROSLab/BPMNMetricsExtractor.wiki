@@ -44,9 +44,7 @@ Since the extracted metrics are more than 240 we are going to report only few of
 "NCD":,
 "NDOin":,
 "NDOout":,
-
 ...
-
 }
 
 ```
