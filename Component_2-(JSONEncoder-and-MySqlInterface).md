@@ -20,11 +20,36 @@ As it is shown in the [Architecture](https://github.com/PROSLab/BPMN_Metadata_Ex
 ```Java
 {
 "Header":{},
-"Basic Metrics":{},
-"Advanced Metrics":{}
+"Basic_Metrics":{},
+"Advanced_Metrics":{}
 }
 ```
+The _Header_ section contains the following fields:
 
+```Java
+{
+"Creation_Date": ,
+"Creation_Time":,
+"File_Name":,
+"id":
+}
+
+The _id_ is really important because it will serve as a primary key in the database, it is calculated using a customized hash function that use data taken from the specific BPMN model.
+
+As their names suggests, the Basic_Metrics and the Advanced_Metrics section of the JSON file contain all the extracted metrics divided by their respective type.
+Since the extracted metrics are more than 240 we are going to report only few of them just to show the structure of these sections:
+
+{
+"NT": ,
+"NCD":,
+"NDOin":,
+"NDOout":,
+
+...
+
+}
+
+```
 ## MySqlInterface
 The **MysqlInterface** permanently saves the **JSON file** into the _database_. The _database_ is composed by three different tables:
 * Basic Metrics
