@@ -60,7 +60,7 @@ The **MysqlInterface** permanently saves the **JSON file** into the _database_. 
 
 The _JSON file_ structure is pretty much reflected on the _database_, the only difference can be found in the _Metrics_Infos_ table.
 
-The _MySqlInterface_ class provides all the methods needed to open a connection with the database, store data and then close the previously opened connection.
+The _MySqlInterface_ class provides all the methods needed to open a connection with the _database_, store data and then close the previously opened connection.
 
 Those methods have already been reported in the [Architecture](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#mysqlinterface) section.
 
