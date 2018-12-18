@@ -1,6 +1,6 @@
 # Brief Introduction
 
-The project architecture is defined by three main components:
+The **project architecture** is defined by three main _components_:
 * [**BPMN Metadata Extractor**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#bpmn-metadata-extractor)
 * [**Extractor Rest API**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#extractor-rest-api)
 * [**User Interface**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#user-interface)
@@ -208,11 +208,11 @@ The following picture describes the ER Diagram of the MySql Database.
 
 ![ER Diagram](http://oi68.tinypic.com/5lp3ir.jpg)
 
-The Model_Infos table stores the ID, name and upload date of every model that has been through the extraction phase.
+The _Model_Infos_ table stores the _ID_, _name_ and _upload date_ of every model that has been through the extraction phase.
 
-The ID is used as a primary key for the Model_Infos table and as secondary key for the Basic_Metrics and Advanced_Metrics tables, so that every extracted metric is bound to its related model, all the metrics are stored in the Basic_Metrics and the Advanced_Metrics tables divided by their kind.
+The _ID_ is used as a **primary key** for the _Model_Infos_ table and as **secondary key** for the _Basic_Metrics_ and _Advanced_Metrics_ tables, so that every extracted metric is bound to its related _BPMN model_, all the metrics are stored in the _Basic_Metrics_ and the_ Advanced_Metrics_ tables divided by their kind.
 
-The Metric_Infos table is used to store name, description and source of all the extracted metrics, those information will be attached to every metric in order to give the user a comprehensive list of metrics and their detailed explanations.
+The _Metric_Infos_ table is used to store _name_, _description_ and _source_ of all the extracted metrics, those information will be attached to every metric in order to give the user a comprehensive list of metrics and their detailed explanations.
 
 ## Extractor Rest API
 ![Extractor Rest API Package](http://oi65.tinypic.com/29ffprr.jpg)
