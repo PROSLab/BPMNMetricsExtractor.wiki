@@ -239,6 +239,9 @@ The User Interface sends the BPMN Model using the following HTML form:
 ```html
 <form action="extractorRest/api/fileUpload" method="post" enctype="multipart/form-data">
 ```
+Which is directly linked to the path of the `extractMetrics()` method of the Extractor Rest API using the 
+`action="extractorRest/api/fileUpload"` attribute.
+
 ## ER Diagram
 The following picture describes the ER Diagram of the MySql Database.
 
