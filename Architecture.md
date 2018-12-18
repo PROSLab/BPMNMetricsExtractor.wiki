@@ -232,7 +232,9 @@ The following method it is used by the rest API to send the selected _BPMN model
 
 The UserInterface workpackage consists of a simple web interface that represents a point of access for users that want to use the BPMN Metadata Extractor.
 
-brief description of html file goes there
+Currently the web interface is basically a simple HTML page that allow the user to upload a BPMN model from its local device and to download the resultant JSON file.
+
+The User Interface sends the BPMN Model using the following <form>:
 
 ```html
 <form action="extractorRest/api/fileUpload" method="post" enctype="multipart/form-data">
