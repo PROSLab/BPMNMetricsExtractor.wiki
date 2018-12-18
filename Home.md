@@ -13,5 +13,6 @@ Further information about components can be found in their respective sections o
 The project uses the following technologies:
 * **Programming Language:** Java 8
 * **External Libraries:** Camunda 7.7, Jersey 2.2.7
+* **Build Automation Tool: Maven 
 * **Server:** Tomcat 9.0
 * **DBMS:** MySql 8.0.13
