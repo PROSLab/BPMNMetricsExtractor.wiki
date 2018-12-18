@@ -208,6 +208,8 @@ The _database_ structure is described in its relative [paragraph](https://github
 
 The **Extractor Rest API** package provides a way for the _bpmnMetadataExtractor_ to enstablish a safe communication with the _User Interface_.
 
+The following method it is used by the rest API to send the selected _BPMN model_ to the _BPMN Metadata Extractor_ and to send back the processed _JSON file_ to the user.
+
 ```Java
 @Path("/fileUpload")
 	@POST
