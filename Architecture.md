@@ -201,6 +201,29 @@ private String insertBasicMetricsString(JsonEncoder json) {
 }
 ```
 
+Once we finish to insert all the metrics in the database we need to close the previously opened connection, to do so, we used this method:
+
+```Java
+public void closeConnection() {
+       if (resultSet != null) {
+           try {
+            	resultSet.close();
+            } catch (SQLException e) { /*ignored*/ }
+        }
+        if (statement != null) {
+            try {
+            	statement.close();
+            } catch (SQLException e) { /*ignored*/ }
+        }
+        if (connection != null) {
+            try {
+            	connection.close();
+            } catch (SQLException e) { /*ignored*/ }
+        }
+        System.out.println("Closing connection to database");
+}
+```
+
 The _database_ structure is described in the next paragraph by using an _ER Diagram_.
 
 ### ER Diagram
