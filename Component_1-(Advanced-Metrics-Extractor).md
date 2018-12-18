@@ -61,7 +61,7 @@ The complexity value affects the readbility, the maintanability, the reliability
 * **CFC**: _control-flow Complexity_
 
 ## Metrics from "A Discourse on Complexity of Process Models"
-*by J. Cardoso, J. Mendling, G. Neumann, H.A. Reijers (2006, doi = {10.1007/11837862\_13}), contained in Business Process Management Workshops by Johann Eder, Schahram Dustdar (Eds.)*
+*by J. Cardoso, J. Mendling, G. Neumann, H.A. Reijers (2006, doi = {10.1007/11837862\_13}), contained in Business Process Management Workshops by Johann Eder, Schahram Dustdar (Eds.), chapter 13, pag. 117-128*
 
 Three metrics of this paper based on the number of Activities and Gateways in the model.
 * **NOA**: _number of Activities_
