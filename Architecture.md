@@ -1,9 +1,9 @@
 # Brief Introduction
 
 The project architecture is defined by three main components:
-* ![**BPMN Metadata Extractor**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#bpmn-metadata-extractor)
-* ![**Extractor Rest API**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#extractor-rest-api)
-* ![**User Interface**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#user-interface)
+* [**BPMN Metadata Extractor**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#bpmn-metadata-extractor)
+* [**Extractor Rest API**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#extractor-rest-api)
+* [**User Interface**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#user-interface)
 
 The **BPMN Metadata Extractor** represents the _core_ of the project, it takes a _BPMN model_ as input and he computes all the required metrics, saving them into a _JSON file_.
 
