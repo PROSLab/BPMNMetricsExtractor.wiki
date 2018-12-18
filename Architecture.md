@@ -30,6 +30,7 @@ In the next sections we will explain how these packages work on their own and ho
  
 ## BPMN Metadata Extractor
 We now focus on the **bpmnMetadataExtractor** package:
+
 ![Extractor Package](http://oi68.tinypic.com/w0jfgz.jpg)
 
 ### Classes Description
