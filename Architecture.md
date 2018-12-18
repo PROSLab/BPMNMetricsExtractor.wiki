@@ -1,11 +1,15 @@
 # Brief Introduction
 
-The project architecture is defined by three main parts:
+The project architecture is defined by three main components:
 * **BPMN Metadata Extractor**
 * **Extractor Rest API**
 * **User Interface**
 
-The BPMN Metadata Extractor is the core of the project, all 
+The **BPMN Metadata Extractor** represents the _core_ of the project, it takes a _BPMN model_ as input and he computes all the required metrics, saving them into a _JSON file_.
+
+When all the metrics are computed, the _BPMN Metadata Extractor_ sends the final _JSON file_ to the **Extractor Rest API**, where it will be processed in order to be correctly downloaded by the user.
+
+The **User Interface** is a simple interface that allows the user to select a _BPMN file_ from his local folders and download its respective _JSON file_ filled with all the extracted metrics.
 
 ***
 
