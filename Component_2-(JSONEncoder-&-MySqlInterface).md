@@ -52,10 +52,14 @@ Since the extracted _metrics_ are more than _240_ altogether, we will report onl
 
 ## MySqlInterface
 The **MysqlInterface** permanently saves the **JSON file** into the _database_. The _database_, as shown in the [Architecture](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#er-diagram) section of this Wiki, is composed by four different tables:
+
 * Model_Infos
 * Basic_Metrics
 * Advanced_Metrics
 * Metrics_Infos
 
-The JSON structure is pretty much reflected on the database, the only difference is the Metrics_Infos table.
+The _JSON file_ structure is pretty much reflected on the _database_, the only difference can be found in the _Metrics_Infos_ table.
+
+The MySqlInterface class provides all the methods needed to open a connection with the database, store data and then close the previously opened connection.
+
 
