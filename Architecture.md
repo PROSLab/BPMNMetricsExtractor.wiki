@@ -201,7 +201,18 @@ private String insertBasicMetricsString(JsonEncoder json) {
 }
 ```
 
-The _database_ structure is described in its relative [paragraph](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#er-diagram) by using an _ER Diagram_.
+The _database_ structure is described in the next paragraph by using an _ER Diagram_.
+
+### ER Diagram
+The following picture describes the ER Diagram of the MySql Database.
+
+![ER Diagram](http://oi68.tinypic.com/5lp3ir.jpg)
+
+The Model_Infos table stores the ID, name and upload date of every model that has been through the extraction phase.
+
+The ID is used as a primary key for the Model_Infos table and as secondary key for the Basic_Metrics and Advanced_Metrics tables, so that every extracted metric is bound to its related model, all the metrics are stored in the Basic_Metrics and the Advanced_Metrics tables divided by their kind.
+
+The Metric_Infos table is used to store name, description and source of all the extracted metrics, those information will be attached to every metric in order to give the user a comprehensive list of metrics and their detailed explanations.
 
 ## Extractor Rest API
 ![Extractor Rest API Package](http://oi65.tinypic.com/29ffprr.jpg)
@@ -241,8 +252,3 @@ The User Interface sends the BPMN Model using the following HTML form:
 ```
 Which is directly linked to the path of the `extractMetrics()` method of the Extractor Rest API using the 
 `action="extractorRest/api/fileUpload"` attribute.
-
-## ER Diagram
-The following picture describes the ER Diagram of the MySql Database.
-
-![ER Diagram](http://oi68.tinypic.com/5lp3ir.jpg)
