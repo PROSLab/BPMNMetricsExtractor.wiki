@@ -234,7 +234,7 @@ The UserInterface workpackage consists of a simple web interface that represents
 
 Currently the web interface is basically a simple HTML page that allow the user to upload a BPMN model from its local device and to download the resultant JSON file.
 
-The User Interface sends the BPMN Model using the following <form>:
+The User Interface sends the BPMN Model using the following HTML form:
 
 ```html
 <form action="extractorRest/api/fileUpload" method="post" enctype="multipart/form-data">
