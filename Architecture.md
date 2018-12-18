@@ -197,4 +197,4 @@ The _database_ structure is described in the next paragraph by using an _ER Diag
 
 ## ER Diagram
 The following picture describes the ER Diagram of the MySql Database.
-![ER Diagram](https://i.imgur.com/1279MBg.png)
+![ER Diagram](http://oi68.tinypic.com/5lp3ir.jpg)
