@@ -5,7 +5,7 @@ For the project's scope, a metric is defined as **advanced** if it is derived by
 
 This type of metrics is useful to have an **in-depth analysis** of the model, exposing a wide variety of informations, ranging from graphs theories related metrics to proportions between model elements.
 
-For this, and beacuse all of those metrics are derived from the works of BPM experts from all over the world, we will be dividing them according to the papers we used as source for our studies and implementations.
+For this, and because all of those metrics are derived from the works of BPM experts from all over the world, we will be dividing them according to the papers we used as source for our studies and implementations.
 * [**Applying software metrics to evaluate business process models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-applying-software-metrics-to-evaluate-business-process-models)
 * [**Control-flow complexity measurement of processes and weyuker’s properties**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-control-flow-complexity-measurement-of-processes-and-weyukers-properties)
 * [**A Discourse on Complexity of Process Models**](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Component_1-(Advanced-Metrics-Extractor)#metrics-from-a-discourse-on-complexity-of-process-models)
