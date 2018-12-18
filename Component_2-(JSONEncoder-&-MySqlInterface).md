@@ -49,7 +49,7 @@ Since the extracted _metrics_ are more than _240_ altogether, we will report onl
 ...
 }
 ```
-The JSON Encoder class also offers a way for the extractor to c
+
 ## MySqlInterface
 The **MysqlInterface** permanently saves the **JSON file** into the _database_. The _database_ is composed by four different tables:
 * Basic_Metrics
