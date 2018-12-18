@@ -50,9 +50,10 @@ Since the extracted _metrics_ are more than _240_ altogether, we will report onl
 }
 ```
 ## MySqlInterface
-The **MysqlInterface** permanently saves the **JSON file** into the _database_. The _database_ is composed by three different tables:
-* Basic Metrics
-* Advanced Metrics
-* Header
+The **MysqlInterface** permanently saves the **JSON file** into the _database_. The _database_ is composed by four different tables:
+* Basic_Metrics
+* Advanced_Metrics
+* Model_Infos
+* Metrics_Infos
 
-Each table corresponds to an entry of the _JSON file_, infact, the _database_ architecture completely reflects the _JSON_structure.
+Apart of the Metrics_Infos table, each table corresponds to a section of the _JSON file_, infact, a great part of the _database_ architecture completely reflects the _JSON_structure.
