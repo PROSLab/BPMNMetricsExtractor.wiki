@@ -22,7 +22,7 @@ The following picture describes the _Metric Extractor Class Diagram_.
 
 ![Project Class Diagram](http://oi64.tinypic.com/2enrxa9.jpg)
 
-##BPMN Metadata Extractor
+## BPMN Metadata Extractor
 We now focus on the **bpmnMetadataExtractor** package:
 ![Extractor Package](http://oi68.tinypic.com/w0jfgz.jpg)
 
