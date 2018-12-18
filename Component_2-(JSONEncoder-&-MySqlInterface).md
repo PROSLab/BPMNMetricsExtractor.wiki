@@ -59,4 +59,4 @@ The **MysqlInterface** permanently saves the **JSON file** into the _database_. 
 
 The JSON structure is pretty much reflected on the database, the only difference is the Metrics_Infos table.
 
-A more detailed explanation together with the ER-Diagram can be found in the [Architecture](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#er-diagram) section of this Wiki.
+The Database structure is explained in the [Architecture](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#er-diagram) section of this Wiki.
