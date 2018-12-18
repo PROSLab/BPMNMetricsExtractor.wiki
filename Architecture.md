@@ -196,6 +196,12 @@ private String insertBasicMetricsString(JsonEncoder json) {
 
 The _database_ structure is described in its relative [paragraph](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Architecture#er-diagram) by using an _ER Diagram_.
 
+## Extractor Rest API
+![Extractor Rest API Package](http://oi65.tinypic.com/29ffprr.jpg)
+
+## User Interface
+
+
 ## ER Diagram
 The following picture describes the ER Diagram of the MySql Database.
 
