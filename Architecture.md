@@ -1,10 +1,11 @@
 # Brief Introduction
 
-The project architecture is defined by two main parts:
-* **Metrics Extractor**
-* **WebService**
+The project architecture is defined by three main parts:
+* **BPMN Metadata Extractor**
+* **Extractor Rest API**
+* **User Interface**
 
-Coming Soon: description of how these two components work together.
+The BPMN Metadata Extractor is the core of the project, all 
 
 ***
 
@@ -19,7 +20,10 @@ All the Metric Extractor components are described in the Project Class Diagram s
 ## Project Class Diagram
 The following picture describes the _Metric Extractor Class Diagram_.
 
-![Project Class Diagram](http://it.tinypic.com/r/2enrxa9/9)
+![Project Class Diagram](http://oi64.tinypic.com/2enrxa9.jpg)
+
+We now focus on the **bpmnMetadataExtractor** package:
+![Extractor Package](http://oi68.tinypic.com/w0jfgz.jpg)
 
 ### Classes Description
 * **BpmnModelReader**
