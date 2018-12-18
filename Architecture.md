@@ -206,6 +206,25 @@ The _database_ structure is described in its relative [paragraph](https://github
 ## Extractor Rest API
 ![Extractor Rest API Package](http://oi65.tinypic.com/29ffprr.jpg)
 
+The **Extractor Rest API** package provides a way for the _bpmnMetadataExtractor_ to enstablish a safe communication with the _User Interface_.
+
+```Java
+@Path("/fileUpload")
+	@POST
+	@Consumes(MediaType.MULTIPART_FORM_DATA)
+	@Produces(MediaType.APPLICATION_JSON)
+	public Response extractMetrics(
+			@FormDataParam("model") InputStream uploadedInputStream,
+			@FormDataParam("model") FormDataContentDisposition fileDetail) {
+		BpmnModelReader metricsExtractor = new BpmnModelReader();
+		String fileName = fileDetail.getFileName().substring(0, fileDetail.getFileName().lastIndexOf('.'));
+		String json = metricsExtractor.getJsonMetrics(uploadedInputStream, fileName);
+		return  Response.ok((Object)json).
+				header("Content-Disposition","attachment; filename = " + fileName + ".json").
+				build();
+	}
+```
+
 ## User Interface
 ![User Interface](http://oi66.tinypic.com/zxjrpl.jpg)
 
