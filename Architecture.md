@@ -19,7 +19,7 @@ All the Metric Extractor components are described in the Project Class Diagram s
 ## Project Class Diagram
 The following picture describes the _Metric Extractor Class Diagram_.
 
-![Project Class Diagram](https://i.imgur.com/09MjXL8.png)
+![Project Class Diagram](http://it.tinypic.com/r/2enrxa9/9)
 
 ### Classes Description
 * **BpmnModelReader**
