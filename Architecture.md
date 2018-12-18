@@ -229,7 +229,27 @@ The following method it is used by the rest API to send the selected _BPMN model
 
 ## User Interface
 ![User Interface](http://oi66.tinypic.com/zxjrpl.jpg)
+The UserInterface workpackage consists of a simple web interface that represents a point of access for users that want to use the BPMN Metadata Extractor.
 
+```html
+<form action="extractorRest/api/fileUpload" method="post" enctype="multipart/form-data">
+	<table border="1">
+		<tr>
+			<td>
+			Select BPMN Model to upload:
+			</td>
+			<td>
+				<input type="file" name="model">
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<input type="submit" name="confirm" value="Compute Metrics">
+			</td>
+		</tr>
+	</table>
+</form>
+```
 ## ER Diagram
 The following picture describes the ER Diagram of the MySql Database.
 
