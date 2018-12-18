@@ -34,7 +34,7 @@ We now focus on the **bpmnMetadataExtractor** package:
 ![Extractor Package](http://oi68.tinypic.com/w0jfgz.jpg)
 
 ### Classes Description
-* **BpmnModelReader**
+* #### **BpmnModelReader**
 
 The BpmnModelReader class is the main class of the project.
 It starts the execution of the metrics computation when a new BPMN file is opened by the BpmnFileOpener, it builds a new Json file and it sets up a new Database Connection.
@@ -71,7 +71,7 @@ public static void main(String[] args){
 }
 ```
 
-* **BpmnFileOpener**
+* #### **BpmnFileOpener**
 
 The BpmnFileOpener class is used to allow the user to choose a _BPMN model_ to read. Once the user selects a _BPMN model_, its relative path is used by the extractor to locate the model from which it will start to extract data.
 The following piece of code shows how the _BpmnFileOpener_ class works:
@@ -91,7 +91,7 @@ public String openFile() {
 }	
 ```
 
-* **BpmnBasicMetricsExtractor**
+* #### **BpmnBasicMetricsExtractor**
 
 The _BpmnBasicMetricsExtractor_ class computes all the _basic metrics_ out of the data extracted from the _BPMN model_.
 There are more than 200 differents functions that operate to extract metrics, once they come up with a result, it is added to the _Json file_.
@@ -104,7 +104,7 @@ public void runMetrics() {
         ...
 }
 ```
-* **BpmnAdvancedMetricsExtractor**
+* #### **BpmnAdvancedMetricsExtractor**
 
 The _BpmnAdvancedMetricsExtractor_ class works basically like the _BpmnBasicMetricsExtractor_, there are only two differences:
 
@@ -121,7 +121,7 @@ public void runMetrics() {
         ...
 }
 ```
-* **JsonEncoder**
+* #### **JsonEncoder**
 
 The _JsonEncoder_ class is used by the extractor to initialize a _Json file_ which will be lately filled with all the _metrics_ extracted from the _BPMN file_.
 It also provides methods to add _basic_ and _advanced metrics_ into it and also a method to create unique _ID_ based on the _BPMN model_ file name and the time of creation.
@@ -164,7 +164,7 @@ return values;
 
 To get the _basic_ and _advanced metrics_ the method used is the same of the _Header_.
 
-* **MySqlInterface**
+* #### **MySqlInterface**
 
 The _MySqlInterface_ class provides a way to connect the program to a _MySql Database_ to permanently save all the _extracted metrics_ to keep them organized and structured.
 
