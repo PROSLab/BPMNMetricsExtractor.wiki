@@ -200,7 +200,7 @@ The _database_ structure is described in its relative [paragraph](https://github
 ![Extractor Rest API Package](http://oi65.tinypic.com/29ffprr.jpg)
 
 ## User Interface
-
+![User Interface](http://oi66.tinypic.com/zxjrpl.jpg)
 
 ## ER Diagram
 The following picture describes the ER Diagram of the MySql Database.
