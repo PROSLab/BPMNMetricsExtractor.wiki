@@ -105,7 +105,7 @@ The result is:
 ## Tests for "Metrics for Process Models"' metrics
 We tested the following metrics with a model reported as an example in the paper. This is the model:
 
-![Test model 08](https://imgur.com/AmFXoga)
+![loan bpmn](http://i64.tinypic.com/2w2fmt5.png)
 
 The results are:
 * Sn: 27
@@ -133,7 +133,7 @@ We also tested the following metrics with the model for "Metric for Process Mode
 ## Tests for "Proposal of square metrics for measuring business process model complexity"'s metrics
 We tested the following metrics with a model reported as an example in the paper. This is the model:
 
-![Test model dsm/psm](https://imgur.com/qYOacfr)
+![](http://i64.tinypic.com/14kgoky.png)
 
 * DSM: 3
 * PSM: 4
