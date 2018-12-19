@@ -4,7 +4,7 @@ The paper shows this model as an example:
 
 immagine modello 00
 
-Its values are: (tabella)?
+Its values are: 
 * TNSE: 1
 * TNIE: 4
 * TNEE: 1
