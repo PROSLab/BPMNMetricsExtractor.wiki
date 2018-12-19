@@ -2,9 +2,9 @@
 Most of the metrics presented in the paper are the same as some of the basic ones, so test are pretty straightforward.
 The paper shows this model as an example:
 
-immagine modello 00
+![Test model 00](https://imgur.com/m1Tg5eL)
 
-Its values are: (tabella)?
+Its values are: 
 * TNSE: 1
 * TNIE: 4
 * TNEE: 1
@@ -27,7 +27,7 @@ Our tool extracts exactly the same values, except for the TNT and the TNCS. Prob
 The only metric present here is the Control-Flow Complexity.
 No example is reported in the paper, so we made one that included every type of relevant gateway.
 
-immagine modello 01
+![Test model 01](https://imgur.com/WA8xIqY)
 
 The result is correct and it is **7**:
 * + 2 from the Exclusive Gateway
@@ -39,7 +39,7 @@ The result is correct and it is **7**:
 
 For the first four metrics, we designed a process that has multiple type of activities and some gateways.
 
-immagine modello 02a
+![Test model 02a](https://imgur.com/4gLB91r)
 
 The results are:
 * NOF: 11 (this is the same as TNSF)
@@ -94,7 +94,7 @@ The results are:
 ## Tests for "Adopting the Cognitive Complexity Measure for Business Process Models"' metrics
 For this metric we created a model containing all the possibile case that can be recognized by it.
 
-Immagine modello 06/07
+
 
 * W: 25
 
@@ -129,7 +129,7 @@ The result is:
 ## Tests for "Metrics for Process Models"' metrics
 We tested the following metrics with a model reported as an example in the paper. This is the model:
 
-immagine loan 
+![Test model 08](https://imgur.com/AmFXoga)
 
 The results are:
 * Sn: 27
@@ -157,7 +157,7 @@ We also tested the following metrics with the model for "Metric for Process Mode
 ## Tests for "Proposal of square metrics for measuring business process model complexity"'s metrics
 We tested the following metrics with a model reported as an example in the paper. This is the model:
 
-psmdsmprova 
+![Test model dsm/psm](https://imgur.com/qYOacfr)
 
 * DSM: 3
 * PSM: 4
