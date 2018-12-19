@@ -1,8 +1,6 @@
 ## Tests for "Applying Software Metrics to evaluate Business Process Models"' metrics
 Most of the metrics presented in the paper are the same as some of the basic ones, so test are pretty straightforward.
-The paper shows this model as an example:
-
-![Test model 00](https://imgur.com/m1Tg5eL)
+We used the model showed in the paper for our tests (_00 Test_).
 
 Its values are: 
 * TNSE: 1
@@ -25,9 +23,7 @@ Our tool extracts exactly the same values, except for the TNT and the TNCS. Prob
 
 ## Tests for "Control-flow Complexity measurement of processes and weyuker’s properties"' metrics
 The only metric present here is the Control-Flow Complexity.
-No example is reported in the paper, so we made one that included every type of relevant gateway.
-
-![Test model 01](https://imgur.com/WA8xIqY)
+No example is reported in the paper, so we made one that included every type of relevant gateway (_01 Test_).
 
 The result is correct and it is **7**:
 * + 2 from the Exclusive Gateway
@@ -36,32 +32,13 @@ The result is correct and it is **7**:
 * + 1 from the Uncontrolled Split
 
 ## Tests for "A Discourse on Complexity of Process Models"' metrics
-
 For the first four metrics, we designed a process that has multiple type of activities and some gateways.
-
-![Test model 02a](https://imgur.com/4gLB91r)
 
 The results are:
 * NOF: 11 (this is the same as TNSF)
 * NOA: 5 (normal task, collapsed sub-processe, call activity, user task, manual task)
 * NOAC: 8 (activities + 3 gateways)
 * NOAJS: 8 (activities + 2 split gateways + 1 join gateway)
-
-For the Halstead-based metrics, we added Data Objects to the previous model, as they are based mostly on those and on activities.
-
-immagine modello 02b
-
-The results are:
-* HPC_V: 15.422064766172813 {(N1+N2)*log2(n1+n2) -> (7+3)*log2(7+3)}
-* HPC_N: 15.509775004326936 {n1*log2(n1) + n2*log2(n2) -> }
-* HPC_D: 9 {(n1/2)*(N2/n2) -> }
-
-with
-* n1 = 7
-* n2 = 3
-* N1 = 6
-* N2 = 3
-
 
 For the IC and the IC-related metrics, we use the same model for test, as it already has several type of activities.
 The results are:
@@ -70,9 +47,8 @@ The results are:
 * Length: 5
 * IC: 20 {Lenght * (NoI * NoO)^2 -> 5 * (2 * 1)^2}
 
-
 ## Tests for "On a quest for good process models: the cross-connectivity metric"'s metrics
-The paper reports 3 models as examples: 
+The paper reports 3 models as examples, that we reproduced in the test's model directory (_Test 04a, Test 04b, Test 04c_). 
 
 modello 04a
 modello 04b
@@ -84,8 +60,6 @@ modello 04c
 
 ## Tests for "Quality metrics for business process modeling"'s metrics
 For the ICP and ECP, we created a model that presented both subprocess with tasks and flows inside and outside it, so that we would have the types of sequence flows that can cover every possible scenario for this metrics.
-
-Immagine modello 05
 
 The results are:
 * ICP: 5
