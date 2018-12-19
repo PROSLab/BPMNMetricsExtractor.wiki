@@ -56,6 +56,15 @@ The results are:
 ## Tests for "On a quest for good process models: the cross-connectivity metric"'s metrics
 The paper reports 3 models as examples, that we reproduced in the test's model directory (_Test 04a, Test 04b, Test 04c_). 
 
+Model 04a:
+![04a](http://i65.tinypic.com/2rdxm3s.png)
+
+Model 04b:
+![04b](http://i66.tinypic.com/33aezbo.png)
+
+Model 04c:
+![04c](http://i63.tinypic.com/15n3mzc.png)
+
 * First model's CC: 0,09131
 * Second model's CC: in the paper -> 0.12486 // with BPMN Metadata Extractor -> 0.11056
 * Third model's CC: 0.08503
@@ -69,8 +78,6 @@ The results are:
  
 ## Tests for "Adopting the Cognitive Complexity Measure for Business Process Models"' metrics
 For this metric we created a model containing all the possibile case that can be recognized by it.
-
-
 
 * W: 25
 
