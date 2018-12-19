@@ -15,4 +15,4 @@
 
 **Tests**
 
-* [Tests]()
+* [Tests](https://github.com/PROSLab/BPMN_Metadata_Extractor/wiki/Tests)
