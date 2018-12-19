@@ -2,6 +2,8 @@
 Most of the metrics presented in the paper are the same as some of the basic ones, so test are pretty straightforward.
 We used the model showed in the paper for our tests (_00 Test_).
 
+![00 Test](http://i65.tinypic.com/30xbc08.png)
+
 Its values are: 
 * TNSE: 1
 * TNIE: 4
