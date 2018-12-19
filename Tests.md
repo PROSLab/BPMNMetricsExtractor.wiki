@@ -23,7 +23,7 @@ Its metric values are:
 
 Our tool extracts exactly the same values, except for the TNT and the TNCS. Probably this is caused by an issue with the original model, as it shows only 2 collapsed sub-processes and 4 normal task, despite the fact that the values reported in the paper are reversed.
 
-## Tests for "Control-flow Complexity measurement of processes and weyuker’s properties"' metrics
+## Tests for "Control-flow Complexity measurement of processes and Weyuker’s properties"' metrics
 The only metric present here is the Control-Flow Complexity.
 No example is reported in the paper, so we made one that included every type of relevant gateway (_01 Test_).
 
@@ -46,7 +46,7 @@ The results are:
 * NOAC: 8 (activities + 3 gateways)
 * NOAJS: 8 (activities + 2 split gateways + 1 join gateway)
 
-For the IC and the IC-related metrics, we use the same model for test, as it already has several types of activities.
+For the IC and the IC-related metrics, we use the same test model, as it already has several types of activities.
 The results are:
 * NoI: 2
 * NoO: 1
