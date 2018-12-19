@@ -27,6 +27,8 @@ Our tool extracts exactly the same values, except for the TNT and the TNCS. Prob
 The only metric present here is the Control-Flow Complexity.
 No example is reported in the paper, so we made one that included every type of relevant gateway (_01 Test_).
 
+![01 Test](http://i66.tinypic.com/2wem6jb.png)
+
 The result is correct and it is **7**:
 * + 2 from the Exclusive Gateway
 * + 3 from the Inclusive Gateway
@@ -36,13 +38,15 @@ The result is correct and it is **7**:
 ## Tests for "A Discourse on Complexity of Process Models"' metrics
 For the first four metrics, we designed a process that has multiple type of activities and some gateways.
 
+![Test 02a](http://i64.tinypic.com/e6rmdy.png)
+
 The results are:
 * NOF: 11 (this is the same as TNSF)
 * NOA: 5 (normal task, collapsed sub-processe, call activity, user task, manual task)
 * NOAC: 8 (activities + 3 gateways)
 * NOAJS: 8 (activities + 2 split gateways + 1 join gateway)
 
-For the IC and the IC-related metrics, we use the same model for test, as it already has several type of activities.
+For the IC and the IC-related metrics, we use the same model for test, as it already has several types of activities.
 The results are:
 * NoI: 2
 * NoO: 1
