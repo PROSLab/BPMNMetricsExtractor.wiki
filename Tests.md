@@ -50,16 +50,12 @@ The results are:
 ## Tests for "On a quest for good process models: the cross-connectivity metric"'s metrics
 The paper reports 3 models as examples, that we reproduced in the test's model directory (_Test 04a, Test 04b, Test 04c_). 
 
-modello 04a
-modello 04b
-modello 04c
-
 * First model's CC: 0,09131
 * Second model's CC: in the paper -> 0.12486 // with BPMN Metadata Extractor -> 0.11056
 * Third model's CC: 0.08503
 
 ## Tests for "Quality metrics for business process modeling"'s metrics
-For the ICP and ECP, we created a model that presented both subprocess with tasks and flows inside and outside it, so that we would have the types of sequence flows that can cover every possible scenario for this metrics.
+For the ICP and ECP, we created a model that presented both subprocess with tasks and flows inside and outside it (_Test 05_), so that we would have the types of sequence flows that can cover every possible scenario for this metrics.
 
 The results are:
 * ICP: 5
