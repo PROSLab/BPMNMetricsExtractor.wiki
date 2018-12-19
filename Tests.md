@@ -97,7 +97,7 @@ The sum of the ND of every node is 22, and the node themselves are 22, so the Me
 ## Tests for "Cohesion and coupling metrics for workflow process design"'s metrics
 To test the Coupling Metrics, we used a process that we specially created to have several types of activities, linked between them.
 
-immagine testCP
+![Coupling test](http://i64.tinypic.com/1fd3xe.png)
 
 The result is:
 * CP: 0.114 
