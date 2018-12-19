@@ -4,7 +4,7 @@ The paper shows this model as an example:
 
 immagine modello 00
 
-Its values are: 
+Its values are: (tabella)?
 * TNSE: 1
 * TNIE: 4
 * TNEE: 1
@@ -119,6 +119,53 @@ The exclusive split gateways are sequential, and they are 2, therefore the value
 The sum of the ND of every node is 22, and the node themselves are 22, so the Mean is 1.
 
 ## Tests for "Cohesion and coupling metrics for workflow process design"'s metrics
+To test the Coupling Metrics, we used a process that we specially created to have several types of activities, linked between them.
 
-* CP: 
+immagine testCP
 
+The result is:
+* CP: 0.114 
+
+## Tests for "Metrics for Process Models"' metrics
+We tested the following metrics with a model reported as an example in the paper. This is the model:
+
+immagine loan 
+
+The results are:
+* Sn: 27
+* Sequentiality: 0.344
+* Diameter: 14
+* Depth: 1
+* GM: 8
+* CH: 0.819
+* CYC: 0.259
+* TS: 2
+* Density: 0.0413
+
+## Tests for "What makes process models understandable?"'s metrics
+We also tested the following metrics with the previous model.
+
+* MCD: 3
+* ACD: 3
+
+## Tests for "Complexity metrics for Workflow nets"' metrics
+We also tested the following metrics with the model for "Metric for Process Models".
+
+* ECaM: 8
+* ECyM: 23
+
+## Tests for "Proposal of square metrics for measuring business process model complexity"'s metrics
+We tested the following metrics with a model reported as an example in the paper. This is the model:
+
+psmdsmprova 
+
+* DSM: 3
+* PSM: 4
+
+## Tests for "Investigating layout complexity"'s metrics
+We also tested the following metrics with the model for "Metric for Process Models".
+
+* Layout_Complexity: -32.28
+
+## Tests for "Guidelines on the aesthetic quality of UML class diagrams"' metrics
+We tested this metric on nonRectilinearFlows, shapesPosition and various models that we modified with Signavio's modeler, to juxtapose the shapes, as it is not permitted in bpmn.io's modeler.
