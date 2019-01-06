@@ -343,7 +343,7 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 * **NCONVAS**: _number of Conversation Associations_
 * **NCONVL**: _number of Conversation Links_
 * **NCONVN**: _number of Conversation Nodes_
-* **NSC**: _number of Subconversations_
+* **NSCONV**: _number of Subconversations_
 
 #### Resources related metrics
 
@@ -409,7 +409,7 @@ The _basic metrics_ implemented by the **Basic Metrics Extractor** for this cate
 * **NPM**: _number of Participant Multiplicities_
 * **NREL**: _number of Relationships_
 * **NREN**: _number of Renderings_
-* **NSC**: _number of Scripts_
+* **NSCR**: _number of Scripts_
 * **NSI**: _number of Signals_
 * **NTEX**: _number of Texts_
 
